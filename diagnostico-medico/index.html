@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Trajeto Ads | Diagnóstico para médicos e clínicas</title>
+<meta name="description" content="Anúncios, qualificação, atendimento e números trabalhando juntos. Diagnóstico gratuito para médicos e donos de clínica que querem crescer com método.">
+<meta property="og:title" content="Diagnóstico gratuito para médicos e clínicas · Trajeto Ads">
+<meta property="og:description" content="Descubra onde sua clínica perde pacientes entre o anúncio e a consulta.">
+<meta property="og:image" content="../logo.png">
+<meta name="theme-color" content="#050D1C">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  window.TRAJETO = {
+    whatsapp: "5581989339561",
+    pixelId: "",
+    planilha: "https://script.google.com/macros/s/AKfycbxIyeJUnOUzmKcy3gZUB12Aux2HnLPCFZ3Noua9d6IbPGAOcMaLet-gxHUdz9HLB8dV/exec"
+  };
+  if (window.TRAJETO.pixelId) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.TRAJETO.pixelId); fbq('track', 'PageView');
+  }
+</script>
+<style>
+:root{
+  --bg:#050D1C;--bg2:#08152B;--ink:#F3F6FB;--muted:#9AA7BD;--dim:#6F7D96;
+  --blue:#4C86FF;--blue2:#2D6BE4;--sky:#8FB3FF;--line:rgba(255,255,255,.09);--card:rgba(255,255,255,.035);
+  --good:#52D49A;--bad:#FF7A7A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Outfit",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.narrow{max-width:760px}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+
+/* background glow */
+.glow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.glow::before{content:"";position:absolute;left:50%;top:-260px;width:1100px;height:700px;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(45,107,228,.42),rgba(45,107,228,.10) 55%,transparent 75%)}
+.glow::after{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 20%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(70% 60% at 50% 20%,#000 30%,transparent 80%)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:600 16.5px "Outfit",sans-serif;
+  border-radius:999px;padding:17px 30px;transition:transform .2s,box-shadow .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:15px;height:15px}
+.btn-pri{color:#fff;background:linear-gradient(180deg,#5B91FF,#2D6BE4);box-shadow:0 14px 40px -12px rgba(76,134,255,.75),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-pri:hover{transform:translateY(-2px);box-shadow:0 18px 50px -12px rgba(76,134,255,.9),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-ghost{color:var(--ink);background:transparent;border:1px solid rgba(255,255,255,.18)}
+.btn-ghost:hover{border-color:rgba(255,255,255,.4)}
+
+/* header */
+header{position:relative;z-index:2}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav img{height:26px;filter:brightness(0) invert(1)}
+.nav .mini{font-size:14px;font-weight:500;color:var(--muted);display:flex;align-items:center;gap:8px}
+.nav .mini b{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;padding:34px 0 70px;text-align:center}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:#CFE0FF;
+  padding:8px 16px;border-radius:999px;background:rgba(76,134,255,.10);border:1px solid rgba(76,134,255,.28)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(76,134,255,.22);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(76,134,255,0)}}
+.hero h1{font-size:clamp(34px,7.2vw,68px);line-height:1.02;font-weight:800;letter-spacing:-.025em;margin:26px auto 0;max-width:15ch}
+.hero h1 .g{background:linear-gradient(90deg,#8FB3FF,#4C86FF 45%,#C9DAFF 70%,#4C86FF);background-size:220% auto;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+@keyframes sheen{to{background-position:220% center}}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);color:#C4CEDF;max-width:600px;margin:22px auto 0}
+.hero .lead b{color:#fff;font-weight:600}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.nots{display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;margin-top:26px;font-size:14.5px;color:var(--muted)}
+.nots span{display:inline-flex;align-items:center;gap:7px}
+.nots svg{width:14px;height:14px;color:var(--bad)}
+.proof{display:inline-flex;align-items:center;gap:14px;margin-top:34px;padding:10px 18px 10px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.avs{display:flex}
+.avs img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--bg);margin-left:-10px}
+.avs img:first-child{margin-left:0}
+.proof p{font-size:14.5px;color:var(--muted);text-align:left;line-height:1.3}
+.proof p b{color:var(--ink);font-weight:600;display:block}
+
+/* sections */
+section{position:relative;padding:84px 0}
+.sec-head{max-width:680px}
+.sec-head.c{margin:0 auto;text-align:center}
+.kicker{font-size:14px;font-weight:600;color:var(--sky)}
+h2{font-size:clamp(28px,4.4vw,44px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin-top:10px}
+.sec-head p{color:var(--muted);font-size:18px;margin-top:14px}
+.band{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* leaks */
+.leaks{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:start}
+.leak-list{list-style:none;display:flex;flex-direction:column;gap:12px}
+.leak-list li{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.leak-list .x{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(255,122,122,.10);color:var(--bad)}
+.leak-list .x svg{width:14px;height:14px}
+.leak-list b{display:block;font-weight:600;font-size:17px}
+.leak-list span{color:var(--muted);font-size:15.5px}
+.quote{margin-top:26px;padding:24px 26px;border-radius:20px;border:1px solid rgba(76,134,255,.3);
+  background:radial-gradient(120% 140% at 0% 0%,rgba(76,134,255,.16),transparent 60%)}
+.quote p{font-size:21px;line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.quote small{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+
+/* funnel visual */
+.fvis{padding:26px;border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.fvis h3{font-size:16px;font-weight:600;color:var(--muted);margin-bottom:18px}
+.frow{display:grid;grid-template-columns:110px 1fr 46px;gap:12px;align-items:center;margin-bottom:12px;font-size:15px}
+.frow .bar{height:12px;border-radius:999px;background:rgba(255,255,255,.06);overflow:hidden}
+.frow .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2D6BE4,#8FB3FF);width:var(--w);transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both}
+.frow b{text-align:right;font-weight:600}
+.frow .lost{color:var(--bad);font-size:13px;grid-column:2/4;margin-top:-6px}
+@keyframes grow{from{transform:scaleX(0)}}
+.fvis .cap{font-size:13.5px;color:var(--dim);margin-top:14px}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding:26px 22px 24px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:rgba(76,134,255,.14);color:var(--sky);font-weight:700;font-size:16px;margin-bottom:18px}
+.step h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.step p{color:var(--muted);font-size:15px;margin-top:8px}
+.step .who{display:inline-block;margin-top:14px;font-size:12.5px;color:var(--sky);background:rgba(76,134,255,.08);border-radius:999px;padding:4px 10px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.split div{padding:20px 22px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.split h4{font-size:15px;font-weight:600;margin-bottom:8px}
+.split ul{list-style:none;color:var(--muted);font-size:15px;display:flex;flex-direction:column;gap:6px}
+.split li::before{content:"— ";color:var(--dim)}
+
+/* results */
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.rc{padding:24px 22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.rc .tag{font-size:13px;color:var(--sky);font-weight:500}
+.rc strong{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;margin-top:10px}
+.rc small{color:var(--muted);font-size:13.5px}
+.rc dl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px}
+.rc dt{color:var(--muted)}
+.rc dd{font-weight:600;text-align:right}
+.rnote{font-size:13.5px;color:var(--dim);margin-top:18px;text-align:center}
+
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.fit > div{padding:28px 26px;border-radius:24px;border:1px solid var(--line);background:var(--card)}
+.fit .yes{border-color:rgba(82,212,154,.28);background:radial-gradient(120% 120% at 0 0,rgba(82,212,154,.08),transparent 60%)}
+.fit h3{font-size:20px;font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.fit h3 svg{width:22px;height:22px}
+.fit .yes h3 svg{color:var(--good)} .fit .no h3 svg{color:var(--bad)}
+.fit ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.fit li{display:flex;gap:12px;font-size:16px;color:#D3DBE8}
+.fit li svg{flex:none;width:18px;height:18px;margin-top:3px}
+.fit .yes li svg{color:var(--good)} .fit .no li svg{color:var(--bad)}
+.fit .ideal{margin-top:18px;font-size:14.5px;color:var(--muted);padding-top:14px;border-top:1px solid var(--line)}
+
+/* what you get */
+.get{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.get ul{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:24px}
+.get li{display:flex;gap:14px;font-size:17px}
+.get li i{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(76,134,255,.14);color:var(--sky);display:grid;place-items:center}
+.get li i svg{width:13px;height:13px}
+.get li span small{display:block;color:var(--muted);font-size:15px}
+
+.how{padding:30px 28px;border-radius:28px;border:1px solid var(--line);background:var(--card)}
+.how h3{font-size:20px;font-weight:600;margin-bottom:20px}
+.how ol{list-style:none;counter-reset:h;display:flex;flex-direction:column;gap:0}
+.how li{display:block;font-size:inherit;position:relative;counter-increment:h;padding:0 0 22px 52px}
+.how li:last-child{padding-bottom:0}
+.how li::before{content:counter(h);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:#0A1830;border:1.5px solid var(--blue);color:var(--sky);font-weight:700;font-size:15px}
+.how li::after{content:"";position:absolute;left:16.5px;top:38px;bottom:4px;width:1px;background:linear-gradient(var(--blue),transparent)}
+.how li:last-child::after{display:none}
+.how li b{display:block;font-weight:600;font-size:17px;padding-top:4px}
+.how li span{color:var(--muted);font-size:15px}
+/* faq */
+.faq{margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.faq details{border-radius:18px;border:1px solid var(--line);background:var(--card);overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:24px;font-weight:300;color:var(--sky);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 22px 20px;color:var(--muted);font-size:16px}
+
+/* final */
+.final{text-align:center;overflow:hidden}
+.final .box{position:relative;padding:60px 26px;border-radius:32px;border:1px solid rgba(76,134,255,.3);
+  background:radial-gradient(80% 120% at 50% 0%,rgba(76,134,255,.22),transparent 65%),var(--bg2)}
+.final h2{max-width:18ch;margin:0 auto}
+.final p{color:#C4CEDF;font-size:18px;max-width:540px;margin:16px auto 30px}
+.final .fine{font-size:14px;color:var(--muted);margin-top:18px}
+
+footer{padding:40px 0 110px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:20px;filter:brightness(0) invert(1);opacity:.7}
+footer a{color:var(--muted)}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(2,6,14,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal.on{display:flex}
+.sheet{position:relative;width:100%;max-width:560px;max-height:94svh;overflow:auto;background:#0A1730;border:1px solid rgba(255,255,255,.1);
+  border-radius:28px 28px 0 0;padding:30px 24px calc(26px + env(safe-area-inset-bottom));animation:up .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet .x{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:22px;cursor:pointer;line-height:1}
+.sheet h3{font-size:24px;font-weight:700;letter-spacing:-.01em;padding-right:40px}
+.sheet .sub{color:var(--muted);font-size:15.5px;margin:6px 0 22px;display:flex;align-items:center;gap:8px}
+.sheet .sub svg{width:15px;height:15px;color:var(--sky)}
+.grp{margin-bottom:14px}
+.grp label{display:block;font-size:14px;font-weight:500;color:#C4CEDF;margin-bottom:7px}
+.grp label small{color:var(--dim);font-weight:400}
+.inp{width:100%;font:400 16.5px "Outfit",sans-serif;color:var(--ink);padding:15px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);outline:none;transition:border-color .15s,background .15s;appearance:none;-webkit-appearance:none}
+.inp:focus{border-color:var(--blue);background:rgba(76,134,255,.06)}
+.inp::placeholder{color:#5D6A82}
+select.inp{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238FB3FF' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+select.inp option{background:#0A1730;color:#F3F6FB}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.radio{display:flex;flex-direction:column;gap:8px}
+.radio label{display:flex;align-items:center;gap:12px;margin:0;padding:14px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);cursor:pointer;font-size:15.5px;color:var(--ink)}
+.radio input{accent-color:#4C86FF;width:18px;height:18px}
+.radio label:has(input:checked){border-color:var(--blue);background:rgba(76,134,255,.08)}
+.err{display:none;color:var(--bad);font-size:14.5px;margin:6px 0 10px}
+.consent{font-size:13px;color:var(--dim);margin-top:12px;display:flex;gap:8px;align-items:flex-start}
+.consent svg{flex:none;width:14px;height:14px;margin-top:2px;color:var(--good)}
+.sheet .btn{width:100%;margin-top:8px}
+.thanks{display:none;text-align:center;padding:14px 0 6px}
+.thanks .ok{width:62px;height:62px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:rgba(82,212,154,.12);color:var(--good)}
+.thanks .ok svg{width:28px;height:28px}
+.thanks h3{padding:0}
+.thanks p{color:var(--muted);margin:8px 0 22px}
+
+/* sticky mobile cta */
+.mcta{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;display:none;transition:transform .3s,opacity .3s}
+.mcta .btn{width:100%}
+.mcta.hide{transform:translateY(120%);opacity:0;pointer-events:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (min-width:700px){
+  .modal{align-items:center}
+  .sheet{border-radius:28px;padding:34px 32px 30px}
+}
+@media (max-width:960px){
+  .steps,.rgrid{grid-template-columns:1fr 1fr}
+  .leaks,.get{grid-template-columns:1fr;gap:34px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .hero{padding:20px 0 56px}
+  .nav .mini{display:none}
+  .ctas .btn{width:100%}
+  .steps,.rgrid,.fit,.split{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .mcta{display:block}
+  .frow{grid-template-columns:92px 1fr 40px;font-size:14px}
+  .quote p{font-size:19px}
+  .final .box{padding:46px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <img src="../logo.png" alt="Trajeto Ads" width="147" height="26">
+    <span class="mini">Para <b>médicos</b> e <b>donos de clínica</b></span>
+  </div>
+</header>
+
+<section class="hero" id="topo" style="padding-top:20px">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="pill"><i></i>Diagnóstico gratuito para médicos e clínicas</span>
+    <h1>Mais contatos não resolvem. Sua clínica precisa de um <span class="g">sistema.</span></h1>
+    <p class="lead">Anúncio, atendimento no WhatsApp e números trabalhando juntos, para a paciente certa chegar e <b>a sua equipe saber transformar conversa em consulta</b>.</p>
+    <div class="ctas">
+      <button class="btn btn-pri" data-open>Quero meu diagnóstico
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      <a class="btn btn-ghost" href="#perfil">Ver se é para mim</a>
+    </div>
+    <div class="nots">
+      <span><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Não é curso</span>
+      <span><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Não é só tráfego</span>
+      <span><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Não prometemos agenda cheia</span>
+    </div>
+    <div class="proof">
+      <div class="avs"><img src="../diagnostico/av/priscila.webp" alt="" width="38" height="38"><img src="../diagnostico/av/william.webp" alt="" width="38" height="38"><img src="../diagnostico/av/victor.webp" alt="" width="38" height="38"><img src="../diagnostico/av/tatianny.webp" alt="" width="38" height="38"></div>
+      <p><b>Médicos e clínicas</b>que já trabalham com a Trajeto</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="problema">
+  <div class="wrap leaks">
+    <div>
+      <div class="sec-head rv">
+        <span class="kicker">Onde o crescimento trava</span>
+        <h2>O problema raramente é só o anúncio.</h2>
+        <p>Na maioria das clínicas, a paciente se perde em algum ponto entre o clique e a consulta. Estes são os gargalos que mais aparecem:</p>
+      </div>
+      <ul class="leak-list rv" style="margin-top:26px">
+        <li><span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Anúncio que atrai curioso</b><span>Muita mensagem, pouca gente com perfil e intenção de fazer o procedimento.</span></div></li>
+        <li><span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>WhatsApp que responde preço primeiro</b><span>A conversa vira tabela de valores antes de a paciente entender o seu diferencial.</span></div></li>
+        <li><span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Ninguém faz follow-up</b><span>Quem disse "vou pensar" some, e ninguém volta a falar com ela.</span></div></li>
+        <li><span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Conteúdo que não diferencia</b><span>O perfil parece com o de qualquer outro especialista da cidade.</span></div></li>
+        <li><span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Sem número, sem decisão</b><span>Não se sabe quantos contatos viraram consulta, nem quanto custou cada paciente.</span></div></li>
+      </ul>
+    </div>
+    <div class="rv">
+      <div class="fvis" aria-label="Exemplo de funil de uma clínica">
+        <h3>Exemplo de um mês típico</h3>
+        <div class="frow"><span>Contatos</span><span class="bar"><i style="--w:100%"></i></span><b>200</b></div>
+        <div class="frow"><span>Conversas</span><span class="bar"><i style="--w:55%"></i></span><b>110</b></div>
+        <span class="frow"><span class="lost">90 nunca receberam uma boa resposta</span></span>
+        <div class="frow"><span>Avaliações</span><span class="bar"><i style="--w:14%"></i></span><b>28</b></div>
+        <span class="frow"><span class="lost">82 pararam no preço ou no "vou pensar"</span></span>
+        <div class="frow"><span>Fechamentos</span><span class="bar"><i style="--w:6%"></i></span><b>12</b></div>
+        <p class="cap">Números ilustrativos. No diagnóstico, montamos esse funil com os dados reais da sua clínica.</p>
+      </div>
+      <div class="quote">
+        <p>O contato barato pode sair caro quando ninguém está preparado para atendê-lo.</p>
+        <small>Por isso a Trajeto cuida do anúncio e prepara a equipe para a conversa.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">Como trabalhamos</span>
+      <h2>Quatro etapas, do anúncio ao relatório.</h2>
+      <p>Cada etapa resolve um ponto do caminho da paciente. Começamos pelo diagnóstico e só depois ligamos os anúncios.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step"><h3>Diagnóstico</h3><p>Analisamos seus números, seu perfil, a concorrência e testamos o atendimento como se fôssemos paciente. Sai um plano de 90 dias.</p><span class="who">Semana 1</span></div>
+      <div class="step"><h3>Demanda</h3><p>Campanhas na Meta e no Google por procedimento, criativos roteirizados e rastreamento do contato até a consulta.</p><span class="who">A partir da semana 2</span></div>
+      <div class="step"><h3>Qualificação e comercial</h3><p>CRM, roteiro de WhatsApp, follow-up e treinamento da sua equipe, com conversas reais da clínica.</p><span class="who">Semanas 2 a 4</span></div>
+      <div class="step"><h3>Acompanhamento</h3><p>Painel de métricas, auditoria semanal do atendimento e relatório mensal com o que muda no mês seguinte.</p><span class="who">Todo mês</span></div>
+    </div>
+    <div class="split rv">
+      <div><h4>A Trajeto faz</h4><ul><li>Cria, sobe e otimiza os anúncios</li><li>Roteiriza e edita os criativos</li><li>Monta CRM, scripts e treina a equipe</li><li>Mede e apresenta os resultados</li></ul></div>
+      <div><h4>A clínica faz</h4><ul><li>Investe a verba direto na Meta e no Google</li><li>Grava os vídeos com a doutora ou o doutor</li><li>Atende as pacientes e agenda</li><li>Registra o que aconteceu com cada contato</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="resultados">
+  <div class="wrap">
+    <div class="sec-head c rv">
+      <span class="kicker">Resultados de clientes</span>
+      <h2>O que acontece quando o sistema roda.</h2>
+      <p>Números reais de clínicas atendidas pela Trajeto, do contato ao fechamento.</p>
+    </div>
+    <div class="rgrid rv">
+      <div class="rc"><span class="tag">Harmonização facial</span><strong>R$ 48.600</strong><small>faturamento gerado</small><dl><dt>Contatos</dt><dd>218</dd><dt>Consultas</dt><dd>36</dd><dt>Fechamentos</dt><dd>18</dd></dl></div>
+      <div class="rc"><span class="tag">Cirurgia plástica</span><strong>R$ 96.000</strong><small>faturamento gerado</small><dl><dt>Contatos</dt><dd>126</dd><dt>Consultas</dt><dd>20</dd><dt>Fechamentos</dt><dd>6</dd></dl></div>
+      <div class="rc"><span class="tag">Lipo de papada</span><strong>R$ 42.000</strong><small>faturamento gerado</small><dl><dt>Contatos</dt><dd>173</dd><dt>Consultas</dt><dd>27</dd><dt>Fechamentos</dt><dd>12</dd></dl></div>
+      <div class="rc"><span class="tag">Nutrologia</span><strong>R$ 51.000</strong><small>faturamento gerado</small><dl><dt>Contatos</dt><dd>237</dd><dt>Consultas</dt><dd>41</dd><dt>Fechamentos</dt><dd>17</dd></dl></div>
+    </div>
+    <p class="rnote">Nomes preservados a pedido dos clientes. Os resultados variam de acordo com a clínica, o procedimento, a verba e o atendimento da equipe.</p>
+  </div>
+</section>
+
+<section id="perfil">
+  <div class="wrap narrow" style="max-width:980px">
+    <div class="sec-head c rv">
+      <span class="kicker">Antes de pedir o diagnóstico</span>
+      <h2>Não atendemos todo perfil. E está tudo bem.</h2>
+      <p>O método funciona melhor quando a clínica já tem estrutura para receber pacientes e quer crescer com processo.</p>
+    </div>
+    <div class="fit rv">
+      <div class="yes">
+        <h3><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>É para você se</h3>
+        <ul>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M4 9.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>É médico(a), profissional da estética/HOF ou dono(a) de clínica</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M4 9.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tem consultório ou clínica em funcionamento</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M4 9.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Quer mais pacientes particulares, com perfil para os seus procedimentos</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M4 9.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tem verba para investir em anúncios todo mês</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M4 9.5l3 3 7-7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Está disposto(a) a ajustar o atendimento da equipe</li>
+        </ul>
+        <p class="ideal">Perfil ideal: clínica faturando a partir de R$ 20 mil por mês.</p>
+      </div>
+      <div class="no">
+        <h3><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Não é para você se</h3>
+        <ul>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M5 5l8 8M13 5l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Procura uma fórmula pronta ou resultado garantido</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M5 5l8 8M13 5l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Quer que alguém de fora atenda as suas pacientes</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M5 5l8 8M13 5l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Ainda não tem onde atender</li>
+          <li><svg viewBox="0 0 18 18" fill="none"><path d="M5 5l8 8M13 5l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Só quer "impulsionar post" de vez em quando</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="diagnostico">
+  <div class="wrap get">
+    <div class="rv">
+      <span class="kicker">O diagnóstico</span>
+      <h2>30 minutos para enxergar onde sua clínica perde pacientes.</h2>
+      <ul>
+        <li><i><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Análise do seu Instagram e dos seus anúncios<small>O que comunica bem e o que afasta a paciente certa.</small></span></li>
+        <li><i><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Mapa do seu funil<small>Contatos, conversas, avaliações e fechamentos, mesmo que estimados.</small></span></li>
+        <li><i><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Os 3 gargalos prioritários<small>O que resolver primeiro para ter mais consultas.</small></span></li>
+        <li><i><svg viewBox="0 0 14 14" fill="none"><path d="M3 7.5l2.5 2.5L11 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Próximos passos, com ou sem a Trajeto<small>Você sai com clareza, mesmo que a gente não trabalhe junto.</small></span></li>
+      </ul>
+      <div class="ctas" style="justify-content:flex-start">
+        <button class="btn btn-pri" data-open>Quero meu diagnóstico
+          <svg viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      </div>
+    </div>
+    <div class="how rv">
+      <h3>Como funciona</h3>
+      <ol>
+        <li><b>Você responde o formulário</b><span>Leva menos de 2 minutos.</span></li>
+        <li><b>A gente analisa o seu perfil</b><span>Instagram, anúncios ativos e concorrência da sua região.</span></li>
+        <li><b>Chamamos você no WhatsApp</b><span>Para marcar o melhor horário.</span></li>
+        <li><b>Conversa de 30 minutos</b><span>Por vídeo, com o mapa do funil e os gargalos da sua clínica.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head c rv">
+      <span class="kicker">Dúvidas frequentes</span>
+      <h2>Antes de você perguntar.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>A Trajeto é uma agência de tráfego?</summary><p>O tráfego é uma parte. Além dos anúncios, a gente monta o processo de atendimento, treina a equipe e acompanha os números até o fechamento. Anúncio sem atendimento preparado desperdiça verba.</p></details>
+      <details><summary>Vocês atendem as pacientes pelo WhatsApp?</summary><p>Não. Quem atende é a equipe da clínica. A Trajeto entrega o roteiro, o follow-up, o CRM e o treinamento, e audita as conversas toda semana para ajustar.</p></details>
+      <details><summary>Vocês garantem agenda cheia?</summary><p>Não. Resultado depende do procedimento, da região, da verba e do atendimento. O que garantimos é método, acompanhamento próximo e transparência nos números todo mês.</p></details>
+      <details><summary>Quanto preciso investir em anúncios?</summary><p>Depende do procedimento e da cidade. No diagnóstico, a gente calcula uma verba inicial que faça sentido para a sua meta. A verba é paga direto à Meta e ao Google, no cartão da clínica.</p></details>
+      <details><summary>Serve para qualquer especialidade?</summary><p>Atendemos médicos, profissionais da estética e HOF e clínicas com procedimentos particulares. Para regras de publicidade do seu conselho, seguimos as normas do CFM, CFO e CFBM.</p></details>
+      <details><summary>O diagnóstico é pago?</summary><p>Não. É uma conversa de 30 minutos, sem compromisso. Se fizer sentido trabalharmos juntos, apresentamos a proposta depois.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="box rv">
+      <h2>Descubra onde sua clínica perde pacientes.</h2>
+      <p>Responda algumas perguntas sobre a sua clínica. A gente analisa o seu perfil e te chama no WhatsApp para marcar o diagnóstico.</p>
+      <button class="btn btn-pri" data-open>Solicitar diagnóstico gratuito
+        <svg viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H5M11 3v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      <p class="fine">Leva menos de 2 minutos · Vagas limitadas por região</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <img src="../logo.png" alt="Trajeto Ads" width="113" height="20">
+    <span>Tráfego e comercial para clínicas · <a href="https://instagram.com/trajeto.ads" target="_blank" rel="noopener">@trajeto.ads</a></span>
+  </div>
+</footer>
+
+<div class="mcta" id="mcta"><button class="btn btn-pri" data-open>Quero meu diagnóstico gratuito</button></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="sheet">
+    <button class="x" type="button" aria-label="Fechar" data-close>×</button>
+    <form id="leadForm" novalidate>
+      <h3 id="mt">Diagnóstico gratuito Trajeto</h3>
+      <p class="sub"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 4.5V8l2.2 1.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Leva menos de 2 minutos</p>
+      <div class="grp"><label for="nome">Nome e sobrenome</label><input class="inp" id="nome" name="nome" autocomplete="name" placeholder="Dra. Ana Souza"></div>
+      <div class="two">
+        <div class="grp"><label for="whats">WhatsApp com DDD</label><input class="inp" id="whats" name="whats" inputmode="tel" autocomplete="tel" placeholder="(81) 99999-9999"></div>
+        <div class="grp"><label for="esp">Especialidade</label><input class="inp" id="esp" name="esp" placeholder="Ex.: dermatologia"></div>
+      </div>
+      <div class="grp"><label for="funcao">Você é</label>
+        <select class="inp" id="funcao" name="funcao"><option value="" disabled selected>Selecione</option><option>Médico(a)</option><option>Profissional da estética / HOF</option><option>Dono(a) ou gestor(a) de clínica</option><option>Outro profissional da saúde</option></select></div>
+      <div class="two">
+        <div class="grp"><label for="fat">Faturamento mensal</label>
+          <select class="inp" id="fat" name="fat"><option value="" disabled selected>Selecione</option><option>Até R$ 20 mil</option><option>R$ 20 a 50 mil</option><option>R$ 50 a 100 mil</option><option>R$ 100 a 250 mil</option><option>Mais de R$ 250 mil</option></select></div>
+        <div class="grp"><label for="invest">Investe em anúncios hoje?</label>
+          <select class="inp" id="invest" name="invest"><option value="" disabled selected>Selecione</option><option>Ainda não invisto</option><option>Até R$ 1 mil/mês</option><option>R$ 1 a 3 mil/mês</option><option>R$ 3 a 6 mil/mês</option><option>Mais de R$ 6 mil/mês</option></select></div>
+      </div>
+      <div class="grp"><label>Sua clínica ou consultório já está em funcionamento?</label>
+        <div class="radio">
+          <label><input type="radio" name="op" value="Sim, já atendo pacientes">Sim, já atendo pacientes</label>
+          <label><input type="radio" name="op" value="Ainda estou montando">Ainda estou montando</label>
+        </div>
+      </div>
+      <div class="grp"><label for="insta">Instagram da clínica <small>(opcional)</small></label><input class="inp" id="insta" name="insta" placeholder="@suaclinica" autocapitalize="off"></div>
+      <p class="err" id="err">Preencha nome, WhatsApp, especialidade e as perguntas de seleção.</p>
+      <button class="btn btn-pri" type="submit">Solicitar diagnóstico gratuito</button>
+      <p class="consent"><svg viewBox="0 0 14 14" fill="none"><rect x="2.5" y="6" width="9" height="6.5" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 6V4.5a2.5 2.5 0 015 0V6" stroke="currentColor" stroke-width="1.3"/></svg>Seus dados ficam seguros e são usados só para avaliar o seu perfil e falar com você pelo WhatsApp.</p>
+    </form>
+    <div class="thanks" id="thanks">
+      <div class="ok"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Solicitação recebida!</h3>
+      <p>Estamos abrindo o WhatsApp para você falar com a equipe da Trajeto.</p>
+      <a class="btn btn-pri" id="waBtn" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll(".rv").forEach(function(el){io.observe(el);});
+
+  var modal=document.getElementById("modal"),last=null;
+  function open(e){last=e&&e.currentTarget;modal.classList.add("on");document.body.style.overflow="hidden";setTimeout(function(){document.getElementById("nome").focus();},60);
+    if(window.fbq)fbq("trackCustom","AbriuFormulario");}
+  function close(){modal.classList.remove("on");document.body.style.overflow="";if(last)last.focus();}
+  document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",open);});
+  document.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",close);});
+  modal.addEventListener("click",function(e){if(e.target===modal)close();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("on"))close();});
+
+  var w=document.getElementById("whats");
+  w.addEventListener("input",function(){var d=w.value.replace(/\D/g,"").slice(0,11);
+    w.value=d.length>6?"("+d.slice(0,2)+") "+d.slice(2,d.length-4)+"-"+d.slice(-4):d.length>2?"("+d.slice(0,2)+") "+d.slice(2):d;});
+
+  var f=document.getElementById("leadForm");
+  f.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var nome=f.nome.value.trim(),wz=f.whats.value.replace(/\D/g,""),esp=f.esp.value.trim(),fn=f.funcao.value,fat=f.fat.value,iv=f.invest.value,
+        op=(f.querySelector('input[name="op"]:checked')||{}).value||"",ig=f.insta.value.trim();
+    if(!nome||wz.length<10||!esp||!fn||!fat||!iv||!op){document.getElementById("err").style.display="block";return;}
+    document.getElementById("err").style.display="none";
+    var p=new URLSearchParams(location.search);
+    var origem="LP Diagnóstico Médico · "+(p.get("utm_source")?[p.get("utm_source"),p.get("utm_campaign"),p.get("utm_content")].filter(Boolean).join(" / "):(document.referrer||"direto"));
+    var msg="Olá! Sou "+nome+" ("+fn+", "+esp+"). Quero meu diagnóstico gratuito. Faturamento: "+fat+". Anúncios: "+iv+"."+(ig?" Instagram: "+ig+".":"");
+    var link="https://wa.me/"+window.TRAJETO.whatsapp+"?text="+encodeURIComponent(msg);
+    try{
+      if(window.TRAJETO.planilha){
+        fetch(window.TRAJETO.planilha,{method:"POST",mode:"no-cors",keepalive:true,
+          body:new URLSearchParams({nome:nome,whatsapp:f.whats.value,clinica:fn+" · "+esp+" · "+op+" · Anúncios: "+iv+(ig?" · "+ig:""),faturamento:fat,origem:origem})});
+      }
+    }catch(x){}
+    if(window.fbq)fbq("track","Lead",{content_name:"Diagnostico Medico LP",currency:"BRL",value:0});
+    document.getElementById("waBtn").href=link;
+    f.style.display="none";document.getElementById("thanks").style.display="block";
+    setTimeout(function(){window.location.href=link;},1400);
+  });
+
+  var b=document.getElementById("mcta"),hero=document.querySelector(".hero .ctas");
+  if(b&&hero&&"IntersectionObserver" in window){
+    new IntersectionObserver(function(e){b.classList.toggle("hide",e[0].isIntersecting||modal.classList.contains("on"));},{threshold:0}).observe(hero);
+  }
+})();
+</script>
+</body>
+</html>
