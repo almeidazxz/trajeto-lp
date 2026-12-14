@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dr. Williams Dutra · Lipo de papada e Harmonização Facial em Boa Viagem, Recife</title>
+<meta name="description" content="Cirurgião bucomaxilofacial especialista em lipo de papada e harmonização facial em Boa Viagem, Recife. Agende sua avaliação pelo WhatsApp.">
+<meta property="og:title" content="Dr. Williams Dutra · Lipo de papada e Harmonização Facial">
+<meta property="og:description" content="Harmonia facial com precisão cirúrgica. Boa Viagem, Recife.">
+<meta property="og:image" content="https://drwilliams.vercel.app/hero-m.webp">
+<meta name="theme-color" content="#060E1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316203A'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23FFFFFF'%3EWD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="hero-m.webp">
+<style>
+:root{
+  --deep:#060E1A;--navy:#16203A;--navy2:#1D2849;--lav:#4F63AE;--lav2:#6A7FD0;--lavt:#A3B1EA;
+  --cream:#FDF9F5;--card:#F4F3F1;--ink:#151B30;--muted:#5C6276;--line:#E8E3DD;
+  --safe:env(safe-area-inset-bottom);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Sora",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:2px solid var(--lavt);outline-offset:3px;border-radius:8px}
+.up{text-transform:uppercase}
+.mono{font-family:"Cormorant Garamond",serif;font-weight:500;letter-spacing:-.08em;line-height:.8}
+
+/* ===== CTA button with motion ===== */
+.cta{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;
+  background:linear-gradient(180deg,#6074C4,#4558A3);color:#fff;font-weight:500;font-size:14px;letter-spacing:.04em;text-transform:uppercase;
+  padding:16px 26px;box-shadow:0 14px 30px -12px rgba(79,99,174,.9),inset 0 1px 0 rgba(255,255,255,.25);animation:breathe 2.6s ease-in-out infinite}
+.cta::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent);animation:shine 3.2s ease-in-out infinite}
+.cta svg{width:18px;height:18px;flex:none}
+.cta .dot{width:8px;height:8px;border-radius:50%;background:#7CF0B0;box-shadow:0 0 0 0 rgba(124,240,176,.7);animation:ping 1.8s infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes shine{0%,55%{left:-60%}85%,100%{left:130%}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(124,240,176,.65)}80%,100%{box-shadow:0 0 0 9px rgba(124,240,176,0)}}
+.cta.sm{padding:10px 16px;font-size:11.5px;animation:none}
+.cta.sm::after{display:none}
+.link{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--lav)}
+
+/* ===== top bar / header (sticky, glass) ===== */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+.hdr .in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.hdr.solid{background:rgba(9,16,32,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.logo{display:flex;align-items:center;gap:9px;color:#fff}
+.logo .mono{font-size:32px}
+.logo .nm{display:flex;flex-direction:column;line-height:1.1;border-left:1px solid rgba(255,255,255,.28);padding-left:9px}
+.logo .nm b{font-weight:300;font-size:14.5px;text-transform:uppercase;letter-spacing:.02em}
+.logo .nm small{font-size:8px;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-top:2px}
+.hdr nav{display:none;gap:28px;font-size:13px;color:#fff}
+.hdr nav a{opacity:.85}.hdr nav a:hover{opacity:1}
+.iconbtn{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.16)}
+.iconbtn svg{width:19px;height:19px}
+
+/* ===== HERO (mobile first) ===== */
+.hero{position:relative;min-height:100svh;background:var(--deep);color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.hero picture{position:absolute;left:0;right:0;top:0;height:64svh}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:58% 0%;transform:scale(1.08);animation:zoomout 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes zoomout{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,26,.5) 0%,rgba(6,14,26,0) 14%,rgba(6,14,26,0) 40%,rgba(6,14,26,.92) 60%,var(--deep) 66%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:calc(46px + var(--safe))}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tag{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.hero h1{font-weight:200;font-size:clamp(30px,8.6vw,46px);line-height:1.08;text-transform:uppercase;letter-spacing:-.005em}
+.hero h1 strong{font-weight:500;display:block}
+.rot{display:inline-grid;vertical-align:bottom;color:var(--lavt);font-weight:400}
+.rot span{grid-area:1/1;opacity:0;transform:translateY(60%);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.rot span.on{opacity:1;transform:none}
+.rot span.out{opacity:0;transform:translateY(-60%)}
+.hero p.sub{font-size:14.5px;font-weight:300;opacity:.86;margin:16px 0 24px;max-width:440px}
+.hero .actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.scrollhint{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.scrollhint i{width:1px;height:26px;background:linear-gradient(#fff,transparent);animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ===== trust strip ===== */
+.trust{background:var(--deep);color:#fff;border-top:1px solid rgba(255,255,255,.08);overflow:hidden}
+.marq{display:flex;gap:40px;white-space:nowrap;padding:16px 0;width:max-content;animation:marq 26s linear infinite}
+.marq span{display:inline-flex;align-items:center;gap:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.marq span::after{content:"✦";color:var(--lavt);opacity:.8}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ===== sections ===== */
+section{padding:72px 0}
+.kick{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--lav);display:inline-flex;align-items:center;gap:10px}
+.kick::before{content:"";width:22px;height:1px;background:currentColor}
+h2{font-weight:200;text-transform:uppercase;font-size:clamp(27px,7vw,40px);line-height:1.1;margin-top:10px}
+h2 strong{font-weight:500}
+.lead{font-size:14.5px;color:var(--muted);font-weight:300;margin-top:12px;max-width:520px}
+.dark{background:var(--navy);color:#fff}
+.dark .lead{color:rgba(255,255,255,.75)}
+.dark .kick{color:var(--lavt)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.split .w{display:inline-block;opacity:0;transform:translateY(.5em);transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.split.in .w{opacity:1;transform:none}
+
+/* ===== treatments carousel ===== */
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px 22px 8px;margin:0 -22px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.tc{flex:0 0 80%;max-width:330px;scroll-snap-align:start;border-radius:22px;padding:26px 22px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column}
+.tc.d{background:linear-gradient(160deg,#22305A,#16203A 60%);color:#fff}
+.tc.l{background:#fff;border:1px solid var(--line)}
+.tc .n{font-size:11px;letter-spacing:.16em;opacity:.6}
+.tc h3{font-weight:400;font-size:21px;line-height:1.2;margin:14px 0 8px}
+.tc p{font-size:13px;font-weight:300;opacity:.85}
+.tc ul{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:300;flex:1}
+.tc li{display:flex;gap:9px}
+.tc li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;margin-top:8px;background:currentColor;opacity:.6}
+.tc a{margin-top:18px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;color:var(--lavt)}
+.tc.l a{color:var(--lav)}
+.tc .ghost{position:absolute;right:-10px;bottom:-30px;font-family:"Cormorant Garamond",serif;font-size:150px;line-height:1;opacity:.07}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:18px}
+.dots i{width:6px;height:6px;border-radius:999px;background:#CFCAD8;transition:width .3s,background .3s}
+.dots i.on{width:22px;background:var(--lav)}
+
+/* ===== results stories ===== */
+.stories{position:relative;margin-top:28px;border-radius:24px;overflow:hidden;background:#0A0A0C;aspect-ratio:4/5;max-width:460px;margin-left:auto;margin-right:auto;box-shadow:0 30px 60px -30px rgba(10,16,40,.6);touch-action:pan-y}
+.stories .bars{position:absolute;top:12px;left:12px;right:12px;z-index:3;display:flex;gap:4px}
+.stories .bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.stories .bars i b{display:block;height:100%;width:0;background:#fff}
+.stories .sl{position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.stories .sl.on{opacity:1}
+.stories .sl img{width:100%;height:100%;object-fit:contain;transform:scale(1.04);transition:transform 6s linear}
+.stories .sl.on img{transform:scale(1)}
+.stories .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.stories .cap b{font-weight:500;font-size:15px;display:block}
+.stories .cap span{font-size:12px;opacity:.75}
+.stories .tap{position:absolute;top:0;bottom:0;width:35%;z-index:2}
+.stories .tap.l{left:0}.stories .tap.r{right:0}
+.stories .hint{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);white-space:nowrap}
+.rnote{text-align:center;font-size:11.5px;color:var(--muted);margin-top:14px;font-weight:300}
+
+/* ===== signs ===== */
+.signs{display:flex;flex-direction:column;gap:10px;margin-top:28px}
+.si{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px 16px}
+.si i{flex:none;width:40px;height:40px;border-radius:12px;background:rgba(163,177,234,.14);color:var(--lavt);display:grid;place-items:center}
+.si i svg{width:19px;height:19px}
+.si b{display:block;font-size:14px;font-weight:500}
+.si span{font-size:12.5px;opacity:.7;font-weight:300}
+
+/* ===== steps ===== */
+.steps{list-style:none;margin-top:30px;position:relative}
+.steps::before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:1px;background:linear-gradient(var(--lav),rgba(79,99,174,.1))}
+.steps li{position:relative;padding:0 0 26px 58px}
+.steps li:last-child{padding-bottom:0}
+.steps .num{position:absolute;left:0;top:0;width:39px;height:39px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:13px;font-weight:500;color:var(--lav)}
+.steps b{display:block;font-weight:500;font-size:16px;padding-top:7px}
+.steps span{font-size:13.5px;color:var(--muted);font-weight:300}
+
+/* ===== about ===== */
+.about{border-radius:26px;overflow:hidden;background:var(--navy);color:#fff}
+.about .ph{aspect-ratio:1/1;background:#08111E url("hero-m.webp") center 8%/cover no-repeat}
+.about .t{padding:30px 24px 32px}
+.about h2{font-size:26px}
+.about p{font-size:13.5px;font-weight:300;opacity:.88;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22)}
+
+/* ===== faq ===== */
+.faq{margin-top:26px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 2px;font-size:15px;font-weight:400;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .3s,background .3s}
+.faq summary i::before{content:"+";font-style:normal;color:var(--lav);font-size:18px;line-height:1}
+.faq details[open] summary i{transform:rotate(45deg);background:#EEF0FA}
+.faq details p{padding:0 2px 18px;font-size:13.5px;color:var(--muted);font-weight:300}
+
+/* ===== final ===== */
+.final{position:relative;background:var(--deep);color:#fff;overflow:hidden;text-align:center;padding:90px 0 110px}
+.final .bigmono{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Cormorant Garamond",serif;font-size:min(90vw,620px);line-height:.75;letter-spacing:-.1em;color:transparent;-webkit-text-stroke:1.5px rgba(163,177,234,.18);pointer-events:none}
+.final .wrap{position:relative}
+.final h2{max-width:14ch;margin:10px auto 0}
+.final p{font-size:14px;font-weight:300;opacity:.8;max-width:420px;margin:14px auto 28px}
+.contact{display:flex;flex-direction:column;gap:10px;margin:34px auto 0;max-width:420px}
+.contact a,.contact div{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:13.5px;text-align:left}
+.contact svg{flex:none;width:18px;height:18px;color:var(--lavt)}
+
+footer{background:#040A14;color:rgba(255,255,255,.55);font-size:11.5px;padding:22px 0 calc(100px + var(--safe));text-align:center;line-height:1.8}
+
+/* ===== sticky bottom bar ===== */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + var(--safe));display:flex;gap:10px;align-items:center;
+  background:linear-gradient(180deg,rgba(6,14,26,0),rgba(6,14,26,.92) 40%);transform:translateY(120%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.dock.show{transform:none}
+.dock .cta{flex:1;padding:16px 18px}
+.dock .ig{width:52px;height:52px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff}
+.dock .ig svg{width:21px;height:21px}
+
+/* ===== desktop ===== */
+@media (min-width:860px){
+  .hdr nav{display:flex}
+  .hero{min-height:680px;justify-content:center}
+  .hero picture{left:auto;right:0;top:0;bottom:0;width:56%;height:auto}
+  .hero picture img{object-position:center top;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+  .hero::after{background:linear-gradient(90deg,var(--deep) 28%,rgba(6,14,26,.7) 44%,rgba(6,14,26,0) 62%)}
+  .hero .wrap{padding-bottom:0}
+  .hero .txt{max-width:520px}
+  .rail{overflow:visible;display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:34px 0 0}
+  .tc{max-width:none}
+  .dots{display:none}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .about{display:grid;grid-template-columns:1fr 1fr}
+  .about .ph{aspect-ratio:auto;min-height:480px}
+  .about .t{padding:50px 46px}
+  .dock{left:auto;right:24px;bottom:24px;background:none;padding:0;width:auto}
+  .dock .cta{flex:none}
+  .dock .ig{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.split .w{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap in">
+    <a class="logo" href="#topo" aria-label="Dr. Williams Dutra"><span class="mono">WD</span><span class="nm"><b>Dr. Williams Dutra</b><small>Bucomaxilofacial · HOF</small></span></a>
+    <nav><a href="#tratamentos">Tratamentos</a><a href="#resultados">Resultados</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="iconbtn wa" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 001.8-1.3 2.3 2.3 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+  </div>
+</header>
+
+<section class="hero" id="topo" style="padding-top:0">
+  <picture>
+        <img src="hero-m.webp" alt="Dr. Williams Dutra, cirurgião bucomaxilofacial" width="900" height="974">
+  </picture>
+  <div class="wrap">
+    <div class="txt">
+      <div class="tagrow"><span class="tag">Boa Viagem · Recife</span><span class="tag">CRO-PE 16813</span></div>
+      <h1>Harmonia facial com precisão cirúrgica para <strong><span class="rot" id="rot"><span class="on">sua papada.</span><span>sua mandíbula.</span><span>seu perfil.</span><span>seus lábios.</span></span></strong></h1>
+      <p class="sub">Lipo de papada e harmonização facial com um cirurgião bucomaxilofacial. Resultado natural, planejado para o seu rosto.</p>
+      <div class="actions">
+        <a class="cta wa" href="#"><span class="dot"></span>Agendar avaliação<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <span class="scrollhint"><i></i>Deslize para conhecer</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust" aria-hidden="true"><div class="marq">
+  <span>Lipo de papada</span><span>Harmonização facial</span><span>Cirurgia bucomaxilofacial</span><span>Certificado de destaque internacional</span><span>Boa Viagem · Recife</span>
+  <span>Lipo de papada</span><span>Harmonização facial</span><span>Cirurgia bucomaxilofacial</span><span>Certificado de destaque internacional</span><span>Boa Viagem · Recife</span>
+</div></div>
+
+<section id="tratamentos">
+  <div class="wrap">
+    <span class="kick rv">Tratamentos</span>
+    <h2 class="split">Técnica cirúrgica, <strong>resultado natural</strong></h2>
+    <p class="lead rv">Deslize para ver os procedimentos e toque para falar sobre o seu caso.</p>
+    <div class="rail" id="rail">
+      <article class="tc d"><span class="n">01</span><h3>Lipo de papada</h3><p>Para a gordura abaixo do queixo que não sai com dieta.</p><ul><li>Papada aparente nas fotos e de perfil</li><li>Pouca definição entre queixo e pescoço</li><li>Contorno mais marcado e natural</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Tenho interesse na lipo de papada.">Quero avaliar →</a><span class="ghost">01</span></article>
+      <article class="tc d"><span class="n">02</span><h3>Contorno facial</h3><p>Definição da mandíbula e equilíbrio do queixo.</p><ul><li>Linha da mandíbula</li><li>Mento (queixo)</li><li>Perfil equilibrado</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Tenho interesse em contorno facial.">Quero avaliar →</a><span class="ghost">02</span></article>
+      <article class="tc d"><span class="n">03</span><h3>Harmonização full face</h3><p>Planejamento completo do rosto, sem exageros.</p><ul><li>Análise das proporções</li><li>Combinação dos procedimentos indicados</li><li>Resultado natural</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Tenho interesse em harmonização full face.">Quero avaliar →</a><span class="ghost">03</span></article>
+      <article class="tc l"><span class="n">04</span><h3>Lábios</h3><p>Volume e contorno proporcionais ao seu rosto.</p><ul><li>Preenchimento labial</li><li>Definição do contorno</li><li>Correção de assimetrias</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Tenho interesse em preenchimento labial.">Quero avaliar →</a><span class="ghost">04</span></article>
+      <article class="tc l"><span class="n">05</span><h3>Rejuvenescimento</h3><p>Pele mais firme e linhas suavizadas.</p><ul><li>Toxina botulínica</li><li>Bioestimulador de colágeno</li><li>Linhas de expressão</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Tenho interesse em rejuvenescimento facial.">Quero avaliar →</a><span class="ghost">05</span></article>
+      <article class="tc l"><span class="n">06</span><h3>Cirurgia bucomaxilofacial</h3><p>Procedimentos cirúrgicos da face.</p><ul><li>Avaliação cirúrgica</li><li>Indicação definida em consulta</li></ul><a class="wa" href="#" data-msg="Olá, Dr. Williams! Gostaria de saber sobre cirurgia bucomaxilofacial.">Quero avaliar →</a><span class="ghost">06</span></article>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section id="resultados" style="background:var(--card)">
+  <div class="wrap two">
+    <div>
+      <span class="kick rv">Resultados reais</span>
+      <h2 class="split">Antes e depois de <strong>pacientes do Dr. Williams</strong></h2>
+      <p class="lead rv">Toque nas laterais da imagem para avançar ou voltar. Casos publicados com autorização dos pacientes.</p>
+    </div>
+    <div>
+      <div class="stories rv" id="stories" aria-roledescription="carrossel" aria-label="Antes e depois">
+        <div class="bars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+        <div class="sl on"><img src="r3.webp" alt="Antes e depois de lipo de papada, vista de perfil" width="686" height="700"><div class="cap"><div><b>Lipo de papada</b><span>Antes e depois · perfil</span></div><span class="hint">1 / 4</span></div></div>
+        <div class="sl"><img src="r4.webp" alt="Antes e depois de lipo de papada, vista de perfil" loading="lazy" width="542" height="668"><div class="cap"><div><b>Lipo de papada</b><span>Antes e depois · perfil</span></div><span class="hint">2 / 4</span></div></div>
+        <div class="sl"><img src="r1.webp" alt="Antes e depois de harmonização facial" loading="lazy" width="518" height="700"><div class="cap"><div><b>Harmonização facial</b><span>Antes e depois</span></div><span class="hint">3 / 4</span></div></div>
+        <div class="sl"><img src="r2.webp" alt="Antes e depois de harmonização facial masculina" loading="lazy" width="544" height="664"><div class="cap"><div><b>Harmonização masculina</b><span>Antes e depois · frontal</span></div><span class="hint">4 / 4</span></div></div>
+        <button class="tap l" aria-label="Anterior"></button><button class="tap r" aria-label="Próximo"></button>
+      </div>
+      <p class="rnote">Os resultados variam de acordo com cada paciente.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap two">
+    <div>
+      <span class="kick rv">Quando procurar</span>
+      <h2 class="split">Sinais que merecem <strong>uma avaliação</strong></h2>
+      <p class="lead rv">Algumas mudanças no rosto não se resolvem com dieta ou cosméticos.</p>
+    </div>
+    <div class="signs">
+      <div class="si rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 15c1.2 1 2.5 1.5 4 1.5s2.8-.5 4-1.5"/></svg></i><div><b>Papada aparente</b><span>Mesmo com o peso controlado</span></div></div>
+      <div class="si rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8c1.5 7 4.5 11 7 11s5.5-4 7-11"/></svg></i><div><b>Mandíbula pouco definida</b><span>Rosto sem contorno de perfil</span></div></div>
+      <div class="si rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8h14M7 16h10"/></svg></i><div><b>Traços desproporcionais</b><span>Queixo, lábios e nariz</span></div></div>
+      <div class="si rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9c3-2 13-2 16 0M4 14c3-2 13-2 16 0"/></svg></i><div><b>Linhas de expressão</b><span>Testa, olhos e sobrancelhas</span></div></div>
+      <div class="si rv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5M12 16h.01"/></svg></i><div><b>Perda de firmeza</b><span>Pele com menos sustentação</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <span class="kick rv">Como funciona</span>
+      <h2 class="split">Do primeiro contato <strong>ao resultado</strong></h2>
+    </div>
+    <ol class="steps">
+      <li class="rv"><span class="num">1</span><b>Conversa no WhatsApp</b><span>A equipe tira suas dúvidas e marca o melhor horário.</span></li>
+      <li class="rv"><span class="num">2</span><b>Avaliação individual</b><span>O Dr. Williams analisa seu rosto e indica o que faz sentido para você.</span></li>
+      <li class="rv"><span class="num">3</span><b>Procedimento</b><span>Realizado com técnica cirúrgica, segurança e planejamento.</span></li>
+      <li class="rv"><span class="num">4</span><b>Acompanhamento</b><span>Retornos para acompanhar sua recuperação de perto.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="sobre" style="padding-top:0">
+  <div class="wrap">
+    <div class="about rv">
+      <div class="ph" role="img" aria-label="Dr. Williams Dutra"></div>
+      <div class="t">
+        <span class="kick" style="color:var(--lavt)">Sobre o</span>
+        <h2>Dr. Williams <strong>Dutra</strong></h2>
+        <p>Cirurgião-dentista especialista em cirurgia e traumatologia bucomaxilofacial, com atuação em harmonização facial e lipo de papada.</p>
+        <p>A formação cirúrgica traz conhecimento profundo da anatomia da face, base para procedimentos mais seguros e resultados em harmonia com os traços de cada paciente.</p>
+        <p>Cada rosto, um cuidado único: avaliação criteriosa, planejamento claro e acompanhamento próximo.</p>
+        <div class="chips"><span>CRO-PE 16813</span><span>Bucomaxilofacial</span><span>Destaque internacional</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" style="background:var(--card)">
+  <div class="wrap two" style="align-items:start">
+    <div><span class="kick rv">Dúvidas</span><h2 class="split">Perguntas <strong>frequentes</strong></h2></div>
+    <div class="faq">
+      <details><summary>Quem pode fazer lipo de papada?<i></i></summary><p>A indicação depende da anatomia, da qualidade da pele e da quantidade de gordura abaixo do queixo. Por isso, a avaliação individual vem antes de qualquer procedimento.</p></details>
+      <details><summary>A lipo de papada dói?<i></i></summary><p>O procedimento é feito com anestesia, para o seu conforto. No pós-operatório pode haver sensibilidade e inchaço, acompanhados nos retornos.</p></details>
+      <details><summary>Como é a recuperação?<i></i></summary><p>Varia de pessoa para pessoa. Na avaliação, o Dr. Williams explica os cuidados, o uso de faixa compressiva quando indicado e quando você pode voltar à rotina.</p></details>
+      <details><summary>A harmonização deixa o rosto artificial?<i></i></summary><p>O planejamento respeita seus traços e proporções. O objetivo é um resultado natural, sem exageros.</p></details>
+      <details><summary>Por que fazer com um bucomaxilofacial?<i></i></summary><p>A especialidade cirúrgica traz conhecimento aprofundado da anatomia da face, o que contribui para um planejamento mais seguro.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contato">
+  <div class="bigmono" aria-hidden="true">WD</div>
+  <div class="wrap">
+    <span class="kick rv" style="color:var(--lavt)">Agende</span>
+    <h2 class="split">Cada rosto merece <strong>um cuidado único</strong></h2>
+    <p class="rv">O primeiro passo é uma avaliação individual. Fale com a equipe pelo WhatsApp.</p>
+    <a class="cta wa rv" href="#"><span class="dot"></span>Agendar avaliação<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="contact">
+      <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Consultório em Boa Viagem, Recife – PE</div>
+      <a class="wa rv" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg>(81) 99937-8424</a>
+      <a class="rv" href="https://www.instagram.com/drwilliamsfilho/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@drwilliamsfilho</a>
+    </div>
+  </div>
+</section>
+
+<footer>Dr. Williams Dutra · Cirurgião Bucomaxilofacial · CRO-PE 16813<br>Os resultados variam de acordo com cada paciente.</footer>
+
+<div class="dock" id="dock">
+  <a class="cta wa" href="#"><span class="dot"></span>Agendar avaliação</a>
+  <a class="ig" href="https://www.instagram.com/drwilliamsfilho/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var WA="5581999378424",def="Olá, Dr. Williams! Gostaria de agendar uma avaliação.";
+  document.querySelectorAll(".wa").forEach(function(a){a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.getAttribute("data-msg")||def);a.target="_blank";a.rel="noopener";});
+
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* split headings into words */
+  document.querySelectorAll(".split").forEach(function(h){
+    var i=0;(function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(t){
+        if(/^\s+$/.test(t)||!t){f.appendChild(document.createTextNode(t));return;}
+        var s=document.createElement("span");s.className="w";s.textContent=t;s.style.transitionDelay=(i++*55)+"ms";f.appendChild(s);});
+        c.parentNode.replaceChild(f,c);}else if(c.nodeType===1)walk(c);});})(h);
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.15,rootMargin:"0px 0px -6% 0px"});
+  document.querySelectorAll(".rv,.split").forEach(function(el,k){io.observe(el);});
+  document.querySelectorAll(".signs .rv,.steps .rv,.contact .rv").forEach(function(el,k){el.style.transitionDelay=(k%5*90)+"ms";});
+
+  /* rotating word */
+  var rot=document.getElementById("rot"),ws=rot.children,ri=0;
+  if(!reduce)setInterval(function(){var a=ws[ri];a.classList.remove("on");a.classList.add("out");
+    ri=(ri+1)%ws.length;var b=ws[ri];b.classList.remove("out");b.classList.add("on");setTimeout(function(){a.classList.remove("out");},700);},2400);
+
+  /* header + dock */
+  var hdr=document.getElementById("hdr"),dock=document.getElementById("dock"),hero=document.getElementById("topo");
+  function onScroll(){var y=scrollY;hdr.classList.toggle("solid",y>40);dock.classList.toggle("show",y>hero.offsetHeight*.55);}
+  addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+  /* carousel dots */
+  var rail=document.getElementById("rail"),dots=document.getElementById("dots"),cards=rail.children;
+  for(var d=0;d<cards.length;d++)dots.appendChild(document.createElement("i"));
+  function upd(){var w=cards[0].offsetWidth+14,k=Math.round(rail.scrollLeft/w);[].forEach.call(dots.children,function(x,j){x.classList.toggle("on",j===k);});}
+  rail.addEventListener("scroll",upd,{passive:true});upd();
+
+  /* stories */
+  var st=document.getElementById("stories"),sl=st.querySelectorAll(".sl"),bars=st.querySelectorAll(".bars b"),cur=0,t0=0,DUR=4200,raf,paused=false,vis=false;
+  function show(n){cur=(n+sl.length)%sl.length;sl.forEach(function(s,j){s.classList.toggle("on",j===cur);});
+    bars.forEach(function(b,j){b.style.width=j<cur?"100%":"0";});t0=performance.now();}
+  function tick(now){if(vis&&!paused){var p=Math.min(1,(now-t0)/DUR);bars[cur].style.width=(p*100)+"%";if(p>=1)show(cur+1);}else{t0=now-(parseFloat(bars[cur].style.width)||0)/100*DUR;}raf=requestAnimationFrame(tick);}
+  st.querySelector(".tap.r").addEventListener("click",function(){show(cur+1);});
+  st.querySelector(".tap.l").addEventListener("click",function(){show(cur-1);});
+  var sx=null;st.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;paused=true;},{passive:true});
+  st.addEventListener("touchend",function(e){paused=false;if(sx==null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));sx=null;});
+  st.addEventListener("mouseenter",function(){paused=true;});st.addEventListener("mouseleave",function(){paused=false;});
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting;},{threshold:.3}).observe(st);
+  show(0);if(!reduce)raf=requestAnimationFrame(tick);else bars.forEach(function(b){b.style.width="100%";});
+})();
+</script>
+</body>
+</html>
