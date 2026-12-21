@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Trajeto Ads | Diagnóstico para médicos e clínicas</title>
+<meta name="description" content="Anúncios por procedimento e atendimento no WhatsApp trabalhando juntos. Diagnóstico gratuito para médicos e donos de clínica.">
+<meta property="og:title" content="Diagnóstico gratuito para médicos e clínicas · Trajeto Ads">
+<meta property="og:description" content="Descubra onde sua clínica perde pacientes entre o anúncio e a consulta.">
+<meta property="og:image" content="https://trajeto-lp.vercel.app/logo.png">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="https://trajeto-lp.vercel.app/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  window.TRAJETO = {
+    whatsapp: "5581989339561",
+    pixelId: "1948592469635331",
+    planilha: "https://script.google.com/macros/s/AKfycbxIyeJUnOUzmKcy3gZUB12Aux2HnLPCFZ3Noua9d6IbPGAOcMaLet-gxHUdz9HLB8dV/exec"
+  };
+  if (window.TRAJETO.pixelId) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.TRAJETO.pixelId); fbq('track', 'PageView');
+  }
+</script>
+<style>
+:root{--bg:#050D1C;--bg2:#08152B;--ink:#F3F6FB;--muted:#9AA7BD;--dim:#6F7D96;--blue:#4C86FF;--blue2:#2D6BE4;--sky:#8FB3FF;--line:rgba(255,255,255,.09);--card:rgba(255,255,255,.035);--good:#52D49A;--bad:#FF7A7A;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Outfit",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+.glow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.glow::before{content:"";position:absolute;left:50%;top:-260px;width:1100px;height:700px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(45,107,228,.42),rgba(45,107,228,.10) 55%,transparent 75%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:600 16.5px "Outfit",sans-serif;border-radius:999px;padding:17px 30px;transition:transform .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn svg{width:18px;height:18px}
+.btn-pri{color:#fff;background:linear-gradient(180deg,#5B91FF,#2D6BE4);box-shadow:0 14px 40px -12px rgba(76,134,255,.75),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-wa{color:#05210F;background:var(--wa);box-shadow:0 14px 40px -14px rgba(37,211,102,.7)}
+.btn-ghost{color:var(--ink);background:transparent;border:1px solid rgba(255,255,255,.18)}
+.btn:hover{transform:translateY(-2px)}
+header{position:relative;z-index:2}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav img{height:26px;filter:brightness(0) invert(1)}
+.nav .mini{font-size:14px;font-weight:500;color:var(--muted)}
+.nav .mini b{color:var(--ink);font-weight:600}
+.hero{position:relative;padding:20px 0 64px;text-align:center}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:#CFE0FF;padding:8px 16px;border-radius:999px;background:rgba(76,134,255,.10);border:1px solid rgba(76,134,255,.28)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.hero h1{font-size:clamp(30px,6.6vw,58px);line-height:1.04;font-weight:800;letter-spacing:-.025em;margin:24px auto 0;max-width:17ch}
+.hero h1 .g{color:var(--sky)}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);color:#C4CEDF;max-width:600px;margin:20px auto 0}
+.hero .lead b{color:#fff;font-weight:600}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hint{font-size:14px;color:var(--muted);margin-top:14px}
+.nots{display:flex;gap:8px 18px;justify-content:center;flex-wrap:wrap;margin-top:24px;font-size:14.5px;color:var(--muted)}
+.nots span{display:inline-flex;align-items:center;gap:7px}
+.nots svg{width:14px;height:14px;color:var(--bad)}
+.proof{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:10px 18px 10px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.avs{display:flex}
+.avs img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--bg);margin-left:-10px}
+.avs img:first-child{margin-left:0}
+.proof p{font-size:14.5px;color:var(--muted);text-align:left;line-height:1.3}
+.proof p b{color:var(--ink);font-weight:600;display:block}
+section{position:relative;padding:76px 0}
+.sec-head{max-width:680px}
+.sec-head.c{margin:0 auto;text-align:center}
+.kicker{font-size:14px;font-weight:600;color:var(--sky)}
+h2{font-size:clamp(28px,4.4vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin-top:10px}
+.sec-head p{color:var(--muted);font-size:18px;margin-top:14px}
+.band{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.leak-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+.leak-list li{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.leak-list .x{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(255,122,122,.10);color:var(--bad)}
+.leak-list .x svg{width:14px;height:14px}
+.leak-list b{display:block;font-weight:600;font-size:17px}
+.leak-list span{color:var(--muted);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.step{padding:24px 22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(76,134,255,.14);color:var(--sky);font-weight:700;margin-bottom:16px}
+.step h3{font-size:19px;font-weight:600}
+.step p{color:var(--muted);font-size:15px;margin-top:8px}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.rc{padding:24px 22px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.rc .tag{font-size:13px;color:var(--sky);font-weight:500}
+.rc strong{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;margin-top:10px}
+.rc small{color:var(--muted);font-size:13.5px}
+.rnote{font-size:13.5px;color:var(--dim);margin-top:18px;text-align:center}
+.faq{margin-top:34px;display:flex;flex-direction:column;gap:10px;max-width:760px;margin-left:auto;margin-right:auto}
+.faq details{border-radius:18px;border:1px solid var(--line);background:var(--card)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:300;color:var(--sky)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 22px 20px;color:var(--muted);font-size:16px}
+.final{text-align:center}
+.final .box{padding:56px 26px;border-radius:32px;border:1px solid rgba(76,134,255,.3);background:radial-gradient(80% 120% at 50% 0%,rgba(76,134,255,.22),transparent 65%),var(--bg2)}
+.final h2{max-width:18ch;margin:0 auto}
+.final p{color:#C4CEDF;font-size:18px;max-width:540px;margin:16px auto 28px}
+footer{padding:40px 0 110px;border-top:1px solid var(--line);color:var(--dim);font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:20px;filter:brightness(0) invert(1);opacity:.7}
+footer a{color:var(--muted)}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(2,6,14,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal.on{display:flex}
+.sheet{position:relative;width:100%;max-width:520px;max-height:94svh;overflow:auto;background:#0A1730;border:1px solid rgba(255,255,255,.1);border-radius:28px 28px 0 0;padding:30px 24px calc(26px + env(safe-area-inset-bottom))}
+.sheet .x{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:22px;cursor:pointer}
+.sheet h3{font-size:24px;font-weight:700;padding-right:40px}
+.sheet .sub{color:var(--muted);font-size:15.5px;margin:6px 0 20px}
+.grp{margin-bottom:14px}
+.grp label{display:block;font-size:14px;font-weight:500;color:#C4CEDF;margin-bottom:7px}
+.inp{width:100%;font:400 16.5px "Outfit",sans-serif;color:var(--ink);padding:15px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);outline:none;appearance:none;-webkit-appearance:none}
+.inp:focus{border-color:var(--blue)}
+.inp::placeholder{color:#5D6A82}
+.err{display:none;color:var(--bad);font-size:14.5px;margin:6px 0 10px}
+.consent{font-size:13px;color:var(--dim);margin-top:12px}
+.inline-form{margin-top:28px;padding:26px 22px;border-radius:24px;background:#0A1730;border:1px solid rgba(76,134,255,.3)}
+.card-cta{max-width:420px;margin:26px auto 0;padding:20px;border-radius:24px;background:rgba(10,23,48,.85);border:1px solid rgba(76,134,255,.28);text-align:left}
+.card-cta .btn{width:100%}
+.card-cta form{display:flex;flex-direction:column;gap:10px}
+.or{display:flex;align-items:center;gap:12px;margin:16px 0 12px;color:var(--muted);font-size:14px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.card-cta .consent{text-align:center;margin-top:12px}
+.mcta{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;display:none}
+.mcta .btn{width:100%}
+@media (min-width:700px){.modal{align-items:center}.sheet{border-radius:28px;padding:34px 32px 30px}}
+@media (max-width:960px){.steps,.rgrid{grid-template-columns:1fr 1fr}.leak-list{grid-template-columns:1fr}}
+@media (max-width:640px){section{padding:58px 0}.nav .mini{display:none}.ctas .btn{width:100%}.steps,.rgrid{grid-template-columns:1fr}.mcta{display:block}.final .box{padding:44px 20px}}
+
+/* tema claro */
+:root{--bg:#F4F6F9;--bg2:#FFFFFF;--ink:#0B1F3A;--muted:#55657D;--dim:#7B889C;--blue:#1E4FD8;--blue2:#163FB0;--sky:#1E4FD8;--line:#E2E7EF;--card:#FFFFFF;--bad:#D64545}
+body{background:var(--bg)}
+.glow{display:none}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.nav img,footer img{filter:none;opacity:1}
+.hero{background:#fff;padding-top:28px}
+.pill{color:var(--blue);background:#EEF3FF;border-color:#D6E1FF}
+.hero h1{color:var(--ink)}
+.hero h1 .g{color:var(--blue)}
+.hero .lead{color:var(--muted)}
+.hero .lead b{color:var(--ink)}
+.card-cta{background:#fff;border:1px solid var(--line);box-shadow:0 18px 50px -24px rgba(11,31,58,.25)}
+.btn-wa{color:#fff;background:#1FAF55;box-shadow:0 12px 28px -14px rgba(31,175,85,.8)}
+.btn-pri{background:var(--ink);box-shadow:none}
+.btn-ghost{color:var(--ink);border-color:var(--line)}
+.inp{color:var(--ink);background:#F7F9FC;border:1.5px solid var(--line)}
+.inp::placeholder{color:#8C98AB}
+.or{color:var(--dim)}
+.proof{background:var(--bg);border-color:var(--line)}
+.avs img{border-color:#fff}
+.leak-list li,.faq details{box-shadow:0 1px 0 rgba(11,31,58,.03)}
+.leak-list .x{background:#FDECEC}
+.band{background:var(--ink);color:#fff;border:0}
+.band h2{color:#fff}
+.band .kicker{color:#9DB8FF}
+.band .rc{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}
+.band .rc .tag{color:#9DB8FF}
+.band .rc small,.band .rnote{color:#A9B6CC}
+.faq summary::after{color:var(--blue)}
+.final .box{background:#fff;border:1px solid var(--line)}
+.final p{color:var(--muted)}
+footer{background:#fff}
+
+/* topo igual ao anuncio */
+header{background:#0B1F3A;border-bottom:0}
+.nav img{filter:brightness(0) invert(1)}
+.hero{background:radial-gradient(120% 80% at 50% 0%,#17356B 0%,#0B1F3A 60%);padding-bottom:40px}
+.hero h1{color:#fff}
+.hero h1 .g{color:#8FB3FF}
+.hero .lead{color:#C4CEDF}
+.hero .lead b{color:#fff}
+.pill{color:#CFE0FF;background:rgba(143,179,255,.12);border-color:rgba(143,179,255,.3)}
+.card-cta{box-shadow:0 24px 60px -20px rgba(0,0,0,.55);border:0}
+.proof{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.proof p{color:#A9B6CC}.proof p b{color:#fff}
+.avs img{border-color:#0B1F3A}
+
+/* destaque do procedimento */
+.hero h1 .g{display:inline-block;color:#fff;background:#1E4FD8;padding:.02em .22em .08em;border-radius:.18em;transform:rotate(-1.5deg);box-shadow:0 10px 30px -10px rgba(30,79,216,.8);margin:.06em 0}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <img src="https://trajeto-lp.vercel.app/logo.png" alt="Trajeto Ads" width="147" height="26">
+  <span class="mini">Para <b>médicos</b> e <b>donos de clínica</b></span>
+</div></header>
+
+<section class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="pill"><i></i><span id="pill">Diagnóstico gratuito para médicos e clínicas</span></span>
+    <h1 id="h1">Doutor, sua agenda de <span class="g" data-proc>procedimentos particulares</span> não precisa depender de indicação.</h1>
+    <p class="lead" id="lead">Anúncios por procedimento e um roteiro para a sua equipe <b>transformar mensagem em consulta</b>.</p>
+    <div class="card-cta">
+      <a class="btn btn-wa" data-wa href="https://wa.me/5581989339561" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.5-.3z"/></svg>
+        Falar no WhatsApp agora</a>
+      <div class="or"><span>ou deixe seu contato</span></div>
+      <form id="leadForm" novalidate>
+        <input class="inp" id="nome" name="nome" autocomplete="name" placeholder="Seu nome" aria-label="Nome">
+        <input class="inp" id="whats" name="whats" inputmode="tel" autocomplete="tel" placeholder="WhatsApp com DDD" aria-label="WhatsApp com DDD">
+        <input class="inp" id="esp" name="esp" placeholder="Especialidade" aria-label="Especialidade">
+        <p class="err" id="err">Preencha nome, WhatsApp e especialidade.</p>
+        <button class="btn btn-pri" type="submit">Quero meu diagnóstico gratuito</button>
+      </form>
+      <p class="consent">Gratuito, 30 minutos, sem compromisso.</p>
+    </div>
+    <div class="proof">
+      <div class="avs"><img src="https://trajeto-lp.vercel.app/diagnostico/av/priscila.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/william.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/victor.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/tatianny.webp" alt="" width="38" height="38"></div>
+      <p><b>Médicos e clínicas</b>que já trabalham com a Trajeto</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section>
+  <div class="wrap">
+    <div class="sec-head c">
+      
+      <h2 id="ph2">O problema raramente é só o anúncio.</h2>
+      
+    </div>
+    <ul class="leak-list" id="leaks"></ul>
+  </div>
+</section>
+
+
+<section class="band">
+  <div class="wrap">
+    <div class="sec-head c">
+      <span class="kicker">Resultados de clientes</span>
+      <h2>Faturamento gerado com as campanhas.</h2>
+    </div>
+    <div class="rgrid" id="rgrid"></div>
+    <p class="rnote">Faturamento de clientes da Trajeto com procedimentos vindos das campanhas. Nomes preservados. Os resultados variam de clínica para clínica.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head c"><span class="kicker">Dúvidas frequentes</span><h2>Antes de você perguntar.</h2></div>
+    <div class="faq" id="faq">
+      <details><summary>Vocês atendem as pacientes pelo WhatsApp?</summary><p>Não. Quem atende é a equipe da clínica. A Trajeto entrega o roteiro, o follow-up e as instruções para a equipe, e acompanha as conversas para ajustar.</p></details>
+      <details><summary>Vocês garantem agenda cheia?</summary><p>Não. O resultado depende do procedimento, da região, da verba e do atendimento. O que garantimos é método, acompanhamento próximo e transparência nos números.</p></details>
+      <details><summary>Quanto preciso investir em anúncios?</summary><p>Depende do procedimento e da cidade. No diagnóstico calculamos uma verba inicial que faça sentido para a sua meta. A verba é paga direto à Meta e ao Google.</p></details>
+      <details><summary>O diagnóstico é pago?</summary><p>Não. É uma conversa de 30 minutos, sem compromisso.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap"><div class="box">
+    <h2 id="fh2">Descubra onde sua clínica perde pacientes.</h2>
+    <p>Diagnóstico gratuito de 30 minutos pelo WhatsApp.</p>
+    <div class="ctas">
+      <a class="btn btn-wa" data-wa href="https://wa.me/5581989339561" target="_blank" rel="noopener">Falar no WhatsApp agora</a>
+      
+    </div>
+  </div></div>
+</section>
+
+<footer><div class="wrap row">
+  <img src="https://trajeto-lp.vercel.app/logo.png" alt="Trajeto Ads" width="113" height="20">
+  <span>Tráfego e comercial para clínicas · <a href="https://instagram.com/trajeto.ads" target="_blank" rel="noopener">@trajeto.ads</a></span>
+</div></footer>
+
+
+
+<script>
+(function(){
+
+  var X='<span class="x"><svg viewBox="0 0 14 14" fill="none"><path d="M3 3l8 8M11 3l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>';
+  var R={cp:["Cirurgia plástica","R$ 198.000"],pa:["Lipo de papada","R$ 80.000"],nu:["Nutrologia","R$ 61.000"],hf:["Harmonização facial","R$ 48.600"]};
+  var D={
+   papada:{proc:"lipo de papada",pill:"Para médicos que fazem lipo de papada",
+    lead:"Anúncios feitos só para lipo de papada e um roteiro para a sua equipe <b>transformar a mensagem em consulta de avaliação</b>.",
+    ph2:"Onde a paciente de papada se perde.",
+    leaks:[["Pergunta o preço e some","A equipe manda o valor antes de explicar o procedimento, e a conversa morre ali."],
+           ["Acha que enzima resolve","Sem explicar a diferença entre enzima e lipo, ela escolhe o mais barato."],
+           ["Medo de cirurgia sem resposta","Dúvidas sobre anestesia, cicatriz e recuperação ficam sem resposta clara."],
+           ["Ninguém faz follow-up","Quem disse \"vou pensar\" nunca mais recebe uma mensagem."]],
+    res:["pa","cp","hf","nu"],
+    faq0:["Vocês já anunciam lipo de papada?","Sim. Um dos nossos clientes gerou R$ 80 mil em lipo de papada com as campanhas. Os anúncios seguem as regras de publicidade médica do CFM."],
+    fh2:"Descubra quantas pacientes de papada sua clínica está perdendo."},
+   blefaro:{proc:"blefaroplastia",pill:"Para médicos que fazem blefaroplastia",
+    lead:"Anúncios feitos só para blefaroplastia e um roteiro para a sua equipe <b>transformar a mensagem em consulta de avaliação</b>.",
+    ph2:"Onde a paciente de blefaro se perde.",
+    leaks:[["Compara só o preço","Ela pede valor para três clínicas e escolhe sem entender a técnica de cada uma."],
+           ["Dúvida de recuperação sem resposta","Roxo, inchaço e dias de afastamento: se a equipe não explica, ela adia."],
+           ["\"Depois eu vejo\" e some","Quem quer operar nas férias ou depois das festas não recebe retorno no momento certo."],
+           ["Sem número, sem decisão","Não se sabe quantas mensagens viraram avaliação, nem quanto custou cada paciente."]],
+    res:["cp","pa","hf","nu"],
+    faq0:["Os anúncios seguem as regras do CFM?","Sim. Nada de promessa de resultado ou sensacionalismo. Os anúncios falam com quem já pensa em fazer a blefaroplastia e explicam o procedimento."],
+    fh2:"Descubra quantas pacientes de blefaro sua clínica está perdendo."}
+  };
+  var path=location.pathname.toLowerCase(), p=new URLSearchParams(location.search), c=(p.get("utm_content")||"").toUpperCase();
+  var key=path.indexOf("blefaro")>-1?"blefaro":path.indexOf("papada")>-1?"papada":c.charAt(0)==="B"?"blefaro":c.charAt(0)==="P"?"papada":"";
+  var d=D[key], proc=d?d.proc:"";
+  if(d){
+    document.querySelectorAll("[data-proc]").forEach(function(el){el.textContent=proc;});
+    document.getElementById("pill").textContent=d.pill;
+    document.getElementById("lead").innerHTML=d.lead;
+    document.getElementById("ph2").textContent=d.ph2;
+    document.getElementById("fh2").textContent=d.fh2;
+    document.getElementById("leaks").innerHTML=d.leaks.map(function(l){return "<li>"+X+"<div><b>"+l[0]+"</b><span>"+l[1]+"</span></div></li>";}).join("");
+    var f0=document.createElement("details");f0.innerHTML="<summary>"+d.faq0[0]+"</summary><p>"+d.faq0[1]+"</p>";
+    var fq=document.getElementById("faq");fq.insertBefore(f0,fq.firstChild);
+    document.title="Trajeto Ads | Pacientes de "+proc;
+  } else {
+    document.getElementById("leaks").innerHTML=[["Anúncio que atrai curioso","Muita mensagem, pouca gente com perfil para o procedimento."],["WhatsApp que responde preço primeiro","A conversa vira tabela de valores antes de a paciente entender o seu diferencial."],["Ninguém faz follow-up","Quem disse \"vou pensar\" some, e ninguém volta a falar com ela."],["Sem número, sem decisão","Não se sabe quantos contatos viraram consulta, nem quanto custou cada paciente."]].map(function(l){return "<li>"+X+"<div><b>"+l[0]+"</b><span>"+l[1]+"</span></div></li>";}).join("");
+  }
+  document.getElementById("rgrid").innerHTML=(d?d.res:["cp","pa","nu","hf"]).map(function(k){return '<div class="rc"><span class="tag">'+R[k][0]+'</span><strong>'+R[k][1]+'</strong><small>faturamento gerado</small></div>';}).join("");
+  var origem="LP Diagnóstico Médico · "+(p.get("utm_source")?[p.get("utm_source"),p.get("utm_campaign"),p.get("utm_content")].filter(Boolean).join(" / "):(document.referrer||"direto"));
+  var base="https://wa.me/"+window.TRAJETO.whatsapp+"?text=";
+  var directMsg="Olá! Vim pela página da Trajeto"+(proc?" sobre "+proc:"")+" e quero meu diagnóstico gratuito.";
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    a.href=base+encodeURIComponent(directMsg);
+    a.addEventListener("click",function(){
+      if(window.fbq){fbq("track","Contact",{content_name:"WhatsApp direto LP"});fbq("track","Lead",{content_name:"WhatsApp direto LP",currency:"BRL",value:0});}
+    });
+  });
+
+
+  var w=document.getElementById("whats");
+  w.addEventListener("input",function(){var d=w.value.replace(/\D/g,"").slice(0,11);
+    w.value=d.length>6?"("+d.slice(0,2)+") "+d.slice(2,d.length-4)+"-"+d.slice(-4):d.length>2?"("+d.slice(0,2)+") "+d.slice(2):d;});
+
+  var f=document.getElementById("leadForm");
+  f.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var nome=f.nome.value.trim(),wz=f.whats.value.replace(/\D/g,""),esp=f.esp.value.trim();
+    if(!nome||wz.length<10||!esp){document.getElementById("err").style.display="block";return;}
+    try{
+      fetch(window.TRAJETO.planilha,{method:"POST",mode:"no-cors",keepalive:true,
+        body:new URLSearchParams({nome:nome,whatsapp:f.whats.value,clinica:esp+(proc?" · interesse: "+proc:""),faturamento:"Não informado",origem:origem})});
+    }catch(x){}
+    if(window.fbq)fbq("track","Lead",{content_name:"Diagnostico Medico LP",currency:"BRL",value:0});
+    var msg="Olá! Sou "+nome+" ("+esp+"). Quero meu diagnóstico gratuito"+(proc?" ("+proc+")":"")+".";
+    setTimeout(function(){window.location.href=base+encodeURIComponent(msg);},250);
+  });
+})();
+</script>
+</body>
+</html>
