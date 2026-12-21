@@ -184,6 +184,7 @@ header{background:#0B1F3A;border-bottom:0}
 
 /* destaque do procedimento */
 .hero h1 .g{display:inline-block;color:#fff;background:#1E4FD8;padding:.02em .22em .08em;border-radius:.18em;transform:rotate(-1.5deg);box-shadow:0 10px 30px -10px rgba(30,79,216,.8);margin:.06em 0}
+select.inp{-webkit-appearance:none;appearance:none;color:#55657D}
 </style>
 </head>
 <body>
@@ -207,11 +208,11 @@ header{background:#0B1F3A;border-bottom:0}
       <form id="leadForm" novalidate>
         <input class="inp" id="nome" name="nome" autocomplete="name" placeholder="Seu nome" aria-label="Nome">
         <input class="inp" id="whats" name="whats" inputmode="tel" autocomplete="tel" placeholder="WhatsApp com DDD" aria-label="WhatsApp com DDD">
-        <input class="inp" id="esp" name="esp" placeholder="Especialidade" aria-label="Especialidade">
-        <p class="err" id="err">Preencha nome, WhatsApp e especialidade.</p>
+        <select class="inp" id="esp" name="esp" aria-label="Você é"><option value="">Você é...</option><option>Cirurgião plástico</option><option>Oftalmologista</option><option>Dermatologista</option><option>Outro médico</option><option>Dentista ou HOF</option><option>Dono ou gestor de clínica</option><option value="paciente">Sou paciente</option></select>
+        <p class="err" id="err">Preencha nome, WhatsApp e quem você é.</p>
         <button class="btn btn-pri" type="submit">Quero meu diagnóstico gratuito</button>
       </form>
-      <p class="consent">Gratuito, 30 minutos, sem compromisso.</p>
+      <p class="consent">Exclusivo para médicos e clínicas. Não atendemos pacientes.</p>
     </div>
     <div class="proof">
       <div class="avs"><img src="https://trajeto-lp.vercel.app/diagnostico/av/priscila.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/william.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/victor.webp" alt="" width="38" height="38"><img src="https://trajeto-lp.vercel.app/diagnostico/av/tatianny.webp" alt="" width="38" height="38"></div>
@@ -325,7 +326,7 @@ header{background:#0B1F3A;border-bottom:0}
   document.querySelectorAll("[data-wa]").forEach(function(a){
     a.href=base+encodeURIComponent(directMsg);
     a.addEventListener("click",function(){
-      if(window.fbq){fbq("track","Contact",{content_name:"WhatsApp direto LP"});fbq("track","Lead",{content_name:"WhatsApp direto LP",currency:"BRL",value:0});}
+      if(window.fbq){fbq("track","Contact",{content_name:"WhatsApp direto LP"});}
     });
   });
 
@@ -338,6 +339,7 @@ header{background:#0B1F3A;border-bottom:0}
   f.addEventListener("submit",function(ev){
     ev.preventDefault();
     var nome=f.nome.value.trim(),wz=f.whats.value.replace(/\D/g,""),esp=f.esp.value.trim();
+    if(esp==="paciente"){var e2=document.getElementById("err");e2.textContent="Esta página é só para médicos e clínicas. Para fazer o procedimento, procure um cirurgião da sua cidade.";e2.style.display="block";return;}
     if(!nome||wz.length<10||!esp){document.getElementById("err").style.display="block";return;}
     try{
       fetch(window.TRAJETO.planilha,{method:"POST",mode:"no-cors",keepalive:true,
