@@ -10,8 +10,10 @@
 <meta name="theme-color" content="#0B1F3A">
 <style>
 *{box-sizing:border-box}
+html{background:#0B1F3A}
 body{margin:0;background:#F4F6F9;color:#0B1F3A;font:16px/1.45 -apple-system,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.top{background:#0B1F3A;color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 18px 18px}
+.top{background:#0B1F3A;color:#fff;padding:calc(env(safe-area-inset-top) + 22px) 18px 18px;position:relative;z-index:2}
+.wrapbg{background:#F4F6F9;min-height:60vh}
 .bar{display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px}
 .brand img{width:30px;height:30px;border-radius:8px}
@@ -101,7 +103,7 @@ function desenhar(leads){
       (n?'<a class="wa" href="https://wa.me/55'+n+'">'+WA+'</a>':'')+'</div>';
   });
   html+='</div>';
-  root.innerHTML=html;
+  root.innerHTML='<div class="wrapbg">'+html+'</div>';
   document.getElementById("ref").onclick=carregar;
   var a=document.getElementById("ativar"); if(a)a.onclick=ativar;
 }
