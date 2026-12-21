@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trajeto Ads</title>
+<link rel="manifest" href="/app/manifest.json">
+<link rel="apple-touch-icon" href="/app/icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trajeto Ads">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0B1F3A">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#0B1F3A;color:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 24px;text-align:center}
+img.logo{width:84px;height:84px;border-radius:20px;margin-bottom:18px}
+h1{font-size:24px;margin:0 0 6px}
+p{color:#A9B6CC;margin:0 0 22px;max-width:320px}
+.btn{display:block;width:100%;max-width:320px;margin:12px auto 0;padding:17px;border-radius:16px;border:0;font:600 17px -apple-system,system-ui,sans-serif;text-decoration:none}
+.pri{background:#fff;color:#0B1F3A}
+.sec{background:rgba(255,255,255,.1);color:#fff}
+#st{font-size:15px;color:#8FB3FF;min-height:22px;margin-top:16px;max-width:320px}
+ol{text-align:left;max-width:320px;color:#C4CEDF;padding-left:20px;margin:0 auto}
+b{color:#fff}
+</style></head><body>
+<img class="logo" src="/app/icon.png" alt="">
+<h1>Trajeto Ads</h1>
+<div id="inst" hidden>
+<p>Instale o app na tela de início para receber os avisos de lead.</p>
+<ol><li>Toque em <b>Compartilhar</b> no Safari</li><li>Escolha <b>Adicionar à Tela de Início</b></li><li>Abra o app pelo ícone novo</li></ol>
+</div>
+<div id="appv" hidden>
+<p>Avisos de lead novo direto no seu celular.</p>
+<button class="btn pri" id="ativar">Ativar notificações</button>
+<a class="btn sec" href="https://claude.ai/artifact/AcbKAFXYujv7bprmhxC1wc">Abrir dashboard</a>
+<button class="btn sec" id="teste" hidden>Enviar aviso de teste</button>
+</div>
+<div id="st"></div>
+<script>
+var KEY="BNiEzOyzHzUj_5zMQjtEhAOWiqrom4KAXXa9hfTLd2T7YXA4vSpshSR8DYZ5cC4asGy9Y7clQ5ILFXlyv14WwT4", EXEC="https://script.google.com/macros/s/AKfycbxIyeJUnOUzmKcy3gZUB12Aux2HnLPCFZ3Noua9d6IbPGAOcMaLet-gxHUdz9HLB8dV/exec";
+var st=document.getElementById("st");
+var standalone=window.navigator.standalone||matchMedia("(display-mode: standalone)").matches;
+document.getElementById(standalone?"appv":"inst").hidden=false;
+function b64(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var r=atob(s);return Uint8Array.from(r,function(c){return c.charCodeAt(0)})}
+if("serviceWorker" in navigator)navigator.serviceWorker.register("/app/sw.js",{scope:"/app/"});
+function salvar(sub,teste){return fetch(EXEC,{method:"POST",mode:"no-cors",body:new URLSearchParams({acao:teste?"teste":"inscrever",sub:JSON.stringify(sub)})})}
+if(standalone&&window.Notification&&Notification.permission==="granted"){document.getElementById("ativar").textContent="Notificações ativas";document.getElementById("teste").hidden=false}
+document.getElementById("ativar").onclick=async function(){
+  var btn=this;
+  try{
+    st.textContent="Ativando...";
+    var perm=await Notification.requestPermission();
+    if(perm!=="granted"){st.textContent="Permissão negada. Ative em Ajustes, Notificações, Trajeto Ads.";return}
+    var reg=await navigator.serviceWorker.ready;
+    var sub=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(KEY)});
+    await salvar(sub,false);
+    st.textContent="Pronto! Você vai receber um aviso a cada lead novo.";
+    btn.textContent="Notificações ativas";
+    document.getElementById("teste").hidden=false;
+  }catch(e){st.textContent="Não deu certo: "+e.message}
+};
+document.getElementById("teste").onclick=async function(){
+  var reg=await navigator.serviceWorker.ready;var sub=await reg.pushManager.getSubscription();
+  if(!sub){st.textContent="Ative as notificações primeiro.";return}
+  await salvar(sub,true);st.textContent="Teste enviado. Bloqueie a tela para ver o aviso.";
+};
+</script></body></html>

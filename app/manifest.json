@@ -1,0 +1,1 @@
+{"name": "Trajeto Ads", "short_name": "Trajeto Ads", "start_url": "/app/", "scope": "/app/", "display": "standalone", "background_color": "#0B1F3A", "theme_color": "#0B1F3A", "icons": [{"src": "/app/icon.png", "sizes": "180x180", "type": "image/png"}]}
