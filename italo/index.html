@@ -71,13 +71,13 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .dot{width:9px;height:9px;border-radius:50%;background:#30d158;box-shadow:0 0 0 4px rgba(48,209,88,.18)}
 .show{position:relative;min-height:600px}
 .show::before{content:"";position:absolute;inset:6% 4% 4%;border-radius:40px;background:radial-gradient(70% 60% at 50% 45%,#262a38,#121318 75%);border:1px solid rgba(255,255,255,.06)}
-.mark{position:absolute;left:9%;top:10%;display:flex;align-items:center;gap:14px;z-index:2}
+.mark{position:absolute;left:50%;top:11%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;z-index:3;white-space:nowrap}
 .mark svg{width:58px;height:58px}.mark b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em}.mark span{font-size:13px;color:var(--mute)}
-.hero1{position:absolute;left:50%;top:50%;width:52%;transform:translate(-50%,-44%) rotate(-6deg);filter:drop-shadow(0 30px 50px rgba(0,0,0,.6));animation:fl 6s ease-in-out infinite}
-.hero2{position:absolute;left:8%;bottom:12%;width:24%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 7s ease-in-out infinite reverse}
-.hero3{position:absolute;right:7%;top:18%;width:24%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 8s ease-in-out infinite}
+.hero1{position:absolute;left:50%;top:58%;width:38%;transform:translate(-50%,-50%) rotate(-6deg);filter:drop-shadow(0 30px 50px rgba(0,0,0,.6));animation:fl 6s ease-in-out infinite}
+.hero2{position:absolute;left:9%;bottom:12%;width:22%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 7s ease-in-out infinite reverse}
+.hero3{position:absolute;right:8%;top:30%;width:22%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 8s ease-in-out infinite}
 @keyframes fl{50%{translate:0 -10px}}
-@media(max-width:900px){.show{min-height:440px;order:-1}}
+@media(max-width:900px){.show{min-height:480px;order:-1}.hero1{width:44%}}
 @media(max-width:900px){.hero .w{grid-template-columns:1fr;min-height:0;padding-top:28px}.badge.a{left:2%;top:20%}.badge.b{right:2%}}
 </style>
 <header class="hero" id="top"><div class="w">
@@ -94,7 +94,7 @@ Importação própria desde 2019
 <div class="proof"><div><b>Originais</b>Novos e lacrados</div><div><b>Na sua porta</b>Envio com rastreio</div><div><b>Em mãos</b>Retirada combinada</div></div>
 </div>
 <div class="show">
-<div class="mark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9a9aa2"/></linearGradient></defs><rect x="2" y="2" width="116" height="116" rx="30" fill="none" stroke="url(#gm)" stroke-width="2"/><path d="M38 34v52" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/><path d="M88 42a24 24 0 1 0 0 36" fill="none" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/></svg><div><b>Italo César</b><span>Importados Apple</span></div></div>
+<div class="mark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="gm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="120"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9a9aa2"/></linearGradient></defs><rect x="2" y="2" width="116" height="116" rx="30" fill="none" stroke="url(#gm)" stroke-width="2"/><path d="M38 34v52" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/><path d="M88 42a24 24 0 1 0 0 36" fill="none" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/></svg><div><b>Italo César</b><span>Importados Apple</span></div></div>
 <img class="hero1" src="/api/img/?k=pm_1" alt="iPhone 17 Pro Max laranja-cósmico">
 <img class="hero2" src="/api/img/?k=app3" alt="AirPods Pro 3">
 <img class="hero3" src="/api/img/?k=ultra" alt="Apple Watch Ultra 3">
