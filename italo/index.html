@@ -99,6 +99,20 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .sl p{color:var(--mute);font-size:16px}
 .sl .pr{font-size:24px;font-weight:600;margin:18px 0 22px}
 .sl .bt{display:flex;gap:10px;flex-wrap:wrap}
+.show2{position:relative;height:460px;border-radius:30px;background:radial-gradient(70% 60% at 50% 42%,#2a2d3a,#121318 75%);border:1px solid var(--line);overflow:hidden;cursor:pointer}
+.show2 img{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+.h1i{left:50%;top:46%;width:auto;height:78%;transform:translate(-50%,-50%) rotate(-6deg);animation:fl 6s ease-in-out infinite}
+.h2i{left:6%;bottom:8%;height:30%;animation:fl 7s ease-in-out infinite reverse}
+.h3i{right:6%;top:12%;height:36%;animation:fl 8s ease-in-out infinite}
+.cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);text-align:center;white-space:nowrap}.cap b{display:block;font-size:18px}.cap span{font-size:12.5px;color:var(--mute)}
+@keyframes fl{50%{translate:0 -10px}}
+.marq2{overflow:hidden;margin-top:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq2 .track{display:flex;gap:10px;width:max-content;animation:run 40s linear infinite}
+.marq2 .mi{display:flex;align-items:center;gap:12px;background:#000;border-radius:999px;padding:6px 16px 6px 6px;box-shadow:0 0 0 1px rgba(255,255,255,.08);flex:none}
+.marq2 .mi img{width:40px;height:40px;object-fit:contain;background:#1b1b20;border-radius:50%;padding:4px}
+.marq2 .mi b{display:block;font-size:13px;font-weight:600}.marq2 .mi span{font-size:12px;color:var(--mute)}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(max-width:700px){.show2{height:340px;border-radius:24px}.cap b{font-size:16px}}
 .dots{display:flex;justify-content:center;gap:7px;margin:14px 0 4px}
 .dots button{width:7px;height:7px;border-radius:4px;background:#3a3a40;transition:width .3s}
 .dots button[aria-current=true]{width:22px;background:var(--ink)}
@@ -115,9 +129,9 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 @media(max-width:600px){.about{padding:46px 0}.about h1{font-size:30px!important}.about p{font-size:15.5px}}
 </style>
 <header class="hx" id="top"><div class="w">
-<div class="island" aria-live="polite"><span class="dot"></span><span id="isl">Destaques Apple</span></div>
-<div class="slides" id="slides"></div>
-<div class="dots" id="dots"></div>
+<div class="island" aria-live="polite"><span class="dot"></span><span id="isl">Lançamento · iPhone 18 Pro Max</span></div>
+<div class="show2" onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})"><img class="h1i" src="/api/img/?k=pm18" alt="iPhone 18 Pro Max bordô"><img class="h2i" src="/api/img/?k=app3" alt="AirPods Pro 3"><img class="h3i" src="/api/img/?k=ultra" alt="Apple Watch Ultra"><div class="cap"><b>iPhone 18 Pro Max</b><span>Lançamento · toque para ver os produtos</span></div></div>
+<div class="marq2"><div class="track" id="track"></div></div>
 <div class="cats" id="catsTop" aria-label="Categorias"></div>
 </div></header>
 
@@ -184,19 +198,7 @@ body{padding-bottom:72px}
 <div class="chips" id="chips"></div>
 <div class="grid" id="grid"></div>
 </div></section>
-<section class="about"><div class="w"><div>
-<div class="route" aria-label="Brasil e Paraguai">
-<span class="flag" title="Brasil"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#1f7a3f"/><path d="M15 3 27 10 15 17 3 10z" fill="#e9c23b"/><circle cx="15" cy="10" r="3.9" fill="#1d3a8a"/></svg></span>
-<span class="ln"></span>
-<span class="flag" title="Paraguai"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#f4f4f4"/><rect width="30" height="6.67" fill="#c4232b"/><rect y="13.33" width="30" height="6.67" fill="#1e3f8f"/><circle cx="15" cy="10" r="2.3" fill="none" stroke="#444" stroke-width=".7"/></svg></span>
-Importação própria desde 2019
-</div>
-<h1>Compre direto de quem importa.<br><span>Receba na sua porta.</span></h1>
-<p>iPhone, Mac, iPad, Apple Watch e AirPods originais e lacrados. Envio com rastreio para todo o Brasil ou entrega em mãos, combinada com o Italo.</p>
-<div class="cta"><a class="btn p" href="#" data-wpp><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Falar com o Italo</a><a class="btn g" href="#produtos">Ver produtos</a></div>
-<div class="proof"><div><b>Originais</b>Novos e lacrados</div><div><b>Na sua porta</b>Envio com rastreio</div><div><b>Em mãos</b>Retirada combinada</div></div>
-</div>
-</div></section>
+
 
 <style>
 .why{padding:70px 0}
@@ -401,17 +403,8 @@ $('#ov').onclick=()=>document.body.classList.remove('bagopen');
 $('#md').onclick=e=>{if(e.target.id==='md')document.body.classList.remove('mdopen')};
 addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('mdopen','bagopen')});
 
-const FEAT=['pm18','mb','ipad','ultra','app3','pm'];
-const sl=FEAT.map(id=>P.find(x=>x.id===id)).filter(Boolean);
-$('#slides').innerHTML=sl.map(x=>`<article class="sl" data-o="${x.id}"><div class="im"><img src="${I(x.g[0])}" alt="${x.n}"></div><div><div class="tg">${x.t||x.c}</div><h2>${x.n}</h2><p>${x.s}</p><div class="pr">${x.p?brl(x.p):'Sob consulta'}</div><div class="bt"><span class="btn p">Ver detalhes</span></div></div></article>`).join('');
-$('#dots').innerHTML=sl.map((x,i)=>`<button aria-label="${x.n}" data-dot="${i}" aria-current="${i===0}"></button>`).join('');
-let cur=0;const S=$('#slides');
-const setCur=i=>{cur=i;document.querySelectorAll('#dots button').forEach((b,k)=>b.setAttribute('aria-current',k===i));const x=sl[i];$('#isl').textContent=x.n+(x.t?' · '+x.t:'')};
-S.addEventListener('scroll',()=>{const i=Math.round(S.scrollLeft/S.clientWidth);if(i!==cur)setCur(i)},{passive:true});
-document.getElementById('dots').addEventListener('click',e=>{const b=e.target.closest('[data-dot]');if(b){S.scrollTo({left:+b.dataset.dot*S.clientWidth,behavior:'smooth'})}});
-let pause=false;S.addEventListener('pointerdown',()=>pause=true);
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(pause||document.hidden)return;S.scrollTo({left:((cur+1)%sl.length)*S.clientWidth,behavior:'smooth'})},4500);
-setCur(0);
+const items=P.map(x=>`<div class="mi" data-o="${x.id}"><img src="${I(x.g[0])}" alt=""><div><b>${x.n}</b><span>${x.p?brl(x.p):'Sob consulta'}</span></div></div>`).join('');$('#track').innerHTML=items+items;
+
 $('#catsTop').innerHTML=[['iPhone','pm18'],['Mac','mb'],['iPad','ipad'],['Watch','ultra'],['AirPods','app3'],['Acessórios','pen'],['Câmera','g7x']].map(([c,k])=>`<button data-go2="${c}"><span><img src="${I(k)}" alt=""></span>${c}</button>`).join('');
 chips();grid();drawBag();
 }
