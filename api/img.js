@@ -12,6 +12,7 @@ const PR = n => `${K}sync_mirakl/928976/xlarge/Apple-Iphone-17-Pro-256gb-Azul-in
 const MAP = {
   pm_1: [PM(1757696972), 240], pm_2: [PM(1757696971), 240], pm_3: [PM(1757696970), 240], pm_4: [PM(1757696975), 240],
   p_1: [PR(1787154541), 240], p_2: [PR(1787154545), 240], p_3: [PR(1787154542), 240], p_4: [PR(1787154544), 240],
+  pm18: ['https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-202609-6-9inch-burgundy?wid=2400&hei=2400&fmt=png-alpha', 228],
   imac: [A('imac-blue-selection-hero-202410'), 0],
   mb: [A('macbook-neo-silver-cto-hero-202603'), 0],
   ipad: [A('ipad-2022-hero-blue-wifi-select'), 0],
