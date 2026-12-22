@@ -2,6 +2,26 @@
   "trailingSlash": true,
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "italocesarimportados.vercel.app"
+        }
+      ],
+      "destination": "/api/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "italocesarimportados.vercel.app"
+        }
+      ],
+      "destination": "/italo/:path*"
+    },
+    {
       "source": "/:path*",
       "has": [
         {
