@@ -101,10 +101,10 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .sl .bt{display:flex;gap:10px;flex-wrap:wrap}
 .show2{position:relative;height:460px;border-radius:30px;background:radial-gradient(70% 60% at 50% 42%,#2a2d3a,#121318 75%);border:1px solid var(--line);overflow:hidden;cursor:pointer}
 .show2 img{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
-.h1i{left:50%;top:46%;width:auto;height:78%;transform:translate(-50%,-50%) rotate(-6deg);animation:fl 6s ease-in-out infinite}
-.h2i{left:6%;bottom:8%;height:30%;animation:fl 7s ease-in-out infinite reverse}
-.h3i{right:6%;top:12%;height:36%;animation:fl 8s ease-in-out infinite}
-.cap{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);text-align:center;white-space:nowrap}.cap b{display:block;font-size:18px}.cap span{font-size:12.5px;color:var(--mute)}
+.h1i{left:50%;top:42%;width:auto;height:64%;transform:translate(-50%,-50%) rotate(-6deg);animation:fl 6s ease-in-out infinite}
+.h2i{left:5%;bottom:20%;height:24%;animation:fl 7s ease-in-out infinite reverse}
+.h3i{right:5%;top:10%;height:32%;animation:fl 8s ease-in-out infinite}
+.cap{position:absolute;left:50%;bottom:16px;z-index:2;transform:translateX(-50%);text-align:center;white-space:nowrap}.cap b{display:block;font-size:18px}.cap span{font-size:12.5px;color:var(--mute)}
 @keyframes fl{50%{translate:0 -10px}}
 .marq2{overflow:hidden;margin-top:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq2 .track{display:flex;gap:10px;width:max-content;animation:run 40s linear infinite}
@@ -403,7 +403,7 @@ $('#ov').onclick=()=>document.body.classList.remove('bagopen');
 $('#md').onclick=e=>{if(e.target.id==='md')document.body.classList.remove('mdopen')};
 addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remove('mdopen','bagopen')});
 
-const items=P.map(x=>`<div class="mi" data-o="${x.id}"><img src="${I(x.g[0])}" alt=""><div><b>${x.n}</b><span>${x.p?brl(x.p):'Sob consulta'}</span></div></div>`).join('');$('#track').innerHTML=items+items;
+const items2=P.map(x=>`<div class="mi" data-o="${x.id}"><img src="${I(x.g[0])}" alt=""><div><b>${x.n}</b><span>${x.p?brl(x.p):'Sob consulta'}</span></div></div>`).join('');$('#track').innerHTML=items2+items2;
 
 $('#catsTop').innerHTML=[['iPhone','pm18'],['Mac','mb'],['iPad','ipad'],['Watch','ultra'],['AirPods','app3'],['Acessórios','pen'],['Câmera','g7x']].map(([c,k])=>`<button data-go2="${c}"><span><img src="${I(k)}" alt=""></span>${c}</button>`).join('');
 chips();grid();drawBag();
