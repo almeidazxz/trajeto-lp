@@ -41,7 +41,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .bag b{min-width:20px;height:20px;border-radius:10px;background:var(--ink);color:#000;font-size:12px;display:grid;place-items:center;padding:0 6px}
 @media(max-width:860px){.links{display:none}}
 </style>
-<div class="top">Produtos Apple originais e lacrados · Envio para todo o Brasil com rastreio</div>
+<div class="top">Produtos Apple originais e lacrados<span> · Envio para todo o Brasil com rastreio</span></div>
 <nav><div class="w">
 <a class="logo" href="#top"><i><svg viewBox="0 0 120 120" width="18" height="18"><path d="M38 34v52" stroke="#000" stroke-width="12" stroke-linecap="round"/><path d="M88 42a24 24 0 1 0 0 36" fill="none" stroke="#000" stroke-width="12" stroke-linecap="round"/></svg></i><span>Italo César<small>Importados Apple</small></span></a>
 <div class="links"><a href="#produtos">iPhone</a><a href="#produtos" data-go="Mac">Mac</a><a href="#produtos" data-go="iPad">iPad</a><a href="#produtos" data-go="Watch">Watch</a><a href="#produtos" data-go="AirPods">AirPods</a><a href="#como">Como comprar</a><a href="#sobre">Quem atende</a></div>
@@ -261,6 +261,32 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="md" id="md" role="dialog" aria-modal="true"><div class="mb" id="mb"></div></div>
 <a class="fab" href="#" data-wpp aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
+<style id="mob">
+@media(max-width:600px){
+.top{font-size:11.5px;padding:8px 12px}.top span{display:none}
+nav .w{height:58px}.logo small{display:none}
+.hero .w{gap:8px;padding-top:22px;padding-bottom:10px}
+.show{order:2;min-height:300px;margin:0 -6px}.show::before{inset:0;border-radius:28px}
+.hero1{width:46%;top:50%}.hero2{width:24%;left:6%;bottom:8%}.hero3{width:24%;right:6%;top:16%}
+.badge.b{display:none}
+.route{font-size:12px;margin-bottom:18px;padding:6px 12px 6px 6px}.flag{width:26px;height:17px}.route .ln{width:16px}
+.hero h1{font-size:34px;line-height:1.08}
+.hero p{font-size:16px;margin:16px 0 22px}
+.cta .btn{flex:1;padding:0 16px}
+.proof{gap:16px;margin-top:26px}.proof div{font-size:12.5px;flex:1}.proof b{font-size:14px}
+.marq{padding:12px 0}.mi{padding:8px 14px 8px 8px}.mi img{width:48px;height:48px}.mi b{font-size:13px}
+#produtos{padding:56px 0 30px}.head{margin-bottom:18px}.head h2{font-size:30px}.head p{font-size:14.5px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pc{padding:12px;border-radius:18px}.pc .img{height:140px;margin-bottom:10px;border-radius:12px}.pc .img img{max-height:118px}
+.pc h3{font-size:14.5px}.pc .spec{font-size:12px;margin:3px 0 10px}.tag{font-size:11px}
+.row{flex-direction:column;align-items:stretch;gap:8px}.price{font-size:16px}.price.c{font-size:13px}
+.add{height:36px;justify-content:center;font-size:13px;padding:0 10px}
+.why{padding:40px 0}.why .grid4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.why .grid4 div{padding:16px}.why b{font-size:14.5px}.why span{font-size:12.5px}.why svg{width:22px;height:22px;margin-bottom:10px}
+#como{padding:40px 0 56px}#como h2,#sobre h2{font-size:30px}
+#sobre{padding:56px 0}#sobre .w{gap:28px}#sobre p{font-size:16px}
+#contato{padding:70px 0}#contato h2{font-size:32px}
+.fab{width:52px;height:52px;right:14px;bottom:14px}
+}</style>
 <script>
 {
 const WPP=''; // número do Italo com DDI e DDD, ex.: 5583999999999
