@@ -43,7 +43,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 </style>
 <div class="top">Produtos Apple originais e lacrados · Envio para todo o Brasil com rastreio</div>
 <nav><div class="w">
-<a class="logo" href="#top"><i>IC</i><span>Italo César<small>Importados Apple</small></span></a>
+<a class="logo" href="#top"><i><svg viewBox="0 0 120 120" width="18" height="18"><path d="M38 34v52" stroke="#000" stroke-width="12" stroke-linecap="round"/><path d="M88 42a24 24 0 1 0 0 36" fill="none" stroke="#000" stroke-width="12" stroke-linecap="round"/></svg></i><span>Italo César<small>Importados Apple</small></span></a>
 <div class="links"><a href="#produtos">iPhone</a><a href="#produtos" data-go="Mac">Mac</a><a href="#produtos" data-go="iPad">iPad</a><a href="#produtos" data-go="Watch">Watch</a><a href="#produtos" data-go="AirPods">AirPods</a><a href="#como">Como comprar</a><a href="#sobre">Quem atende</a></div>
 <button class="bag" id="openBag" aria-label="Abrir sacola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b id="bagN">0</b></button>
 </div></nav>
@@ -69,7 +69,16 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 .badge.a{left:0;top:28%}.badge.b{right:0;bottom:16%}
 .badge img{width:38px;height:38px;object-fit:contain}
 .dot{width:9px;height:9px;border-radius:50%;background:#30d158;box-shadow:0 0 0 4px rgba(48,209,88,.18)}
-@media(max-width:900px){.hero .w{grid-template-columns:1fr;min-height:0;padding-top:28px}.me{min-height:420px;order:-1}.badge.a{left:2%;top:20%}.badge.b{right:2%}}
+.show{position:relative;min-height:600px}
+.show::before{content:"";position:absolute;inset:6% 4% 4%;border-radius:40px;background:radial-gradient(70% 60% at 50% 45%,#262a38,#121318 75%);border:1px solid rgba(255,255,255,.06)}
+.mark{position:absolute;left:9%;top:10%;display:flex;align-items:center;gap:14px;z-index:2}
+.mark svg{width:58px;height:58px}.mark b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em}.mark span{font-size:13px;color:var(--mute)}
+.hero1{position:absolute;left:50%;top:50%;width:52%;transform:translate(-50%,-44%) rotate(-6deg);filter:drop-shadow(0 30px 50px rgba(0,0,0,.6));animation:fl 6s ease-in-out infinite}
+.hero2{position:absolute;left:8%;bottom:12%;width:24%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 7s ease-in-out infinite reverse}
+.hero3{position:absolute;right:7%;top:18%;width:24%;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5));animation:fl 8s ease-in-out infinite}
+@keyframes fl{50%{translate:0 -10px}}
+@media(max-width:900px){.show{min-height:440px;order:-1}}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr;min-height:0;padding-top:28px}.badge.a{left:2%;top:20%}.badge.b{right:2%}}
 </style>
 <header class="hero" id="top"><div class="w">
 <div>
@@ -79,15 +88,17 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 <span class="flag" title="Paraguai"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#f4f4f4"/><rect width="30" height="6.67" fill="#c4232b"/><rect y="13.33" width="30" height="6.67" fill="#1e3f8f"/><circle cx="15" cy="10" r="2.3" fill="none" stroke="#444" stroke-width=".7"/></svg></span>
 Importação própria desde 2019
 </div>
-<h1>Apple original.<br><span>Com procedência e atendimento direto.</span></h1>
-<p>iPhone, Mac, iPad, Apple Watch e AirPods lacrados. Você fala com o Italo do primeiro contato até a entrega, sem intermediários.</p>
+<h1>Compre direto de quem importa.<br><span>Receba na sua porta.</span></h1>
+<p>iPhone, Mac, iPad, Apple Watch e AirPods originais e lacrados. Envio com rastreio para todo o Brasil ou entrega em mãos, combinada com o Italo.</p>
 <div class="cta"><a class="btn p" href="#" data-wpp><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Falar com o Italo</a><a class="btn g" href="#produtos">Ver produtos</a></div>
-<div class="proof"><div><b>Lacrados</b>Produtos novos e originais</div><div><b>Rastreio</b>Envio para todo o Brasil</div><div><b>Direto</b>Atendimento pelo WhatsApp</div></div>
+<div class="proof"><div><b>Originais</b>Novos e lacrados</div><div><b>Na sua porta</b>Envio com rastreio</div><div><b>Em mãos</b>Retirada combinada</div></div>
 </div>
-<div class="me">
-<img class="pic" src="img/italo.webp" alt="Italo César" width="500" height="560">
-<div class="badge a"><span class="dot"></span><div><b>Italo César</b>Responde pessoalmente</div></div>
-<div class="badge b"><img src="/api/img/?k=pm_1" alt=""><div><b>iPhone 17 Pro Max</b>Disponível</div></div>
+<div class="show">
+<div class="mark"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9a9aa2"/></linearGradient></defs><rect x="2" y="2" width="116" height="116" rx="30" fill="none" stroke="url(#gm)" stroke-width="2"/><path d="M38 34v52" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/><path d="M88 42a24 24 0 1 0 0 36" fill="none" stroke="url(#gm)" stroke-width="9" stroke-linecap="round"/></svg><div><b>Italo César</b><span>Importados Apple</span></div></div>
+<img class="hero1" src="/api/img/?k=pm_1" alt="iPhone 17 Pro Max laranja-cósmico">
+<img class="hero2" src="/api/img/?k=app3" alt="AirPods Pro 3">
+<img class="hero3" src="/api/img/?k=ultra" alt="Apple Watch Ultra 3">
+<div class="badge b"><span class="dot"></span><div><b>Compra segura</b>Direto com o importador</div></div>
 </div>
 </div></header>
 
